@@ -61,7 +61,7 @@ export const projects: Project[] = [
         tagline: "Real-time AI video intelligence with alerts you can explain",
         description:
                 "Upload a clip or use your webcam to detect and track people and objects with YOLO11 and ByteTrack. Draw zones and counting lines, get alerts for loitering, running, falls and objects left behind, ask questions about any video, and review incidents with evidence frames and an audit trail.",
-        tags: ["Computer Vision", "YOLO11", "Object Tracking", "FastAPI", "Next.js", "Supabase"],
+        tags: ["Computer Vision", "YOLO11", "Object Tracking", "FastAPI", "React", "Next.js", "Supabase"],
         year: "2026",
         featured: true,
         url: "https://sentinel-vision-indol.vercel.app/",
@@ -157,7 +157,7 @@ export const projects: Project[] = [
     tagline: "Lightweight Hybrid Face Verification Engine",
     description:
       "A fast, privacy-conscious facial verification system powered by MobileFaceNet and ONNX Runtime CPU inference, with INT8 quantization for a memory-efficient verification API.",
-    tags: ["MobileFaceNet", "ONNX Runtime", "INT8 Quantization", "Computer Vision", "Python", "Next.js"],
+    tags: ["MobileFaceNet", "ONNX Runtime", "INT8 Quantization", "Computer Vision", "Python", "JavaScript"],
     year: "2026",
     featured: true,
     url: "https://lightface-hybrid-ai.vercel.app/",
