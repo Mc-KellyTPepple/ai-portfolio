@@ -13,8 +13,7 @@ export type CaseStudyData = {
   image: { src: string; alt: string; caption: string };
   resultsHeading: string;
   resultsIntro: string;
-  table: { head: string[]; rows: string[][] };
-  tableNote?: string;
+  table: { head: string[]; rows: string[][]; tableNote?: string };
   pointsHeading: string;
   points: { title: string; text: string }[];
   limits: string[];
@@ -93,7 +92,7 @@ export default function CaseStudy({ d }: { d: CaseStudyData }) {
               </tbody>
             </table>
           </div>
-          {d.tableNote && <p className="cvNote">{d.tableNote}</p>}
+          {d.table.tableNote && <p className="cvNote">{d.table.tableNote}</p>}
         </section>
 
         <section className="section">
