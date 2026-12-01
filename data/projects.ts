@@ -72,6 +72,7 @@ export const projects: Project[] = [
   },
   {
     slug: "rag-evalkit",
+    image: "/thumbs/rag-evalkit.webp",
     title: "rag-evalkit",
     tagline: "An open-source test harness for RAG and LLM apps",
     description:
@@ -87,6 +88,7 @@ export const projects: Project[] = [
   },
   {
     slug: "pytorch-pets-finetune",
+    image: "/thumbs/pytorch-pets-finetune.webp",
     title: "PyTorch Pets Fine-tuning",
     tagline: "Fine-tuning, ONNX export and INT8, with honest baselines",
     description:
