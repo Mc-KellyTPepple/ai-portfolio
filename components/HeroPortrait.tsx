@@ -32,7 +32,7 @@ export default function HeroPortrait({ projectCount }: Props) {
       <div className="portraitChip portraitChipTop">
         <span className="statusDot" aria-hidden="true" />
         <strong>{projectCount}</strong>
-        <span>projects deployed</span>
+        <span>projects</span>
       </div>
       <div className="portraitChip portraitChipSide">
         <span className="portraitChipLabel">Focus</span>

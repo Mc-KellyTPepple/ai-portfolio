@@ -125,7 +125,7 @@ const principles = [
   },
   {
     title: "Deployed, not just demoed",
-    text: "Live projects with real endpoints, built to run on modest hardware and work in the real world.",
+    text: "Live projects with real endpoints and open-source tools, built to run on modest hardware and work in the real world.",
   },
 ];
 
@@ -193,7 +193,7 @@ export default function Home() {
           <dl className="statsBand">
             <div>
               <dd>{featuredProjects.length}</dd>
-              <dt>Deployed projects</dt>
+              <dt>Projects</dt>
             </div>
             <div>
               <dd>{PUBLISHED_EVALUATIONS}</dd>
