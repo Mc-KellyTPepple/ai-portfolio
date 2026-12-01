@@ -42,7 +42,7 @@ const background: { title: string; items: BackgroundItem[] }[] = [
     items: [
       {
         head: "Lecturer I, Federal Polytechnic of Oil and Gas Bonny",
-        meta: "2018 – present",
+        meta: "December 2017 – present",
         text: "Applied research in AI, machine learning and computer vision. Head of Department; chair of the examination moderation and appraisal committees; supervised 10+ undergraduate projects.",
       },
       {
@@ -260,8 +260,9 @@ export default function Home() {
             <p className="eyebrow">Background</p>
             <h2>Research and teaching, applied</h2>
             <p>
-              Ten years of teaching and research in electronic and computer
-              engineering, now focused on building and evaluating AI systems.
+              More than fifteen years of teaching, research and technical work in
+              electronic and computer engineering, now focused on building and
+              evaluating AI systems.
             </p>
           </div>
 
@@ -290,16 +291,18 @@ export default function Home() {
           <details id="publications" className="pubBox">
             <summary>
               Selected publications ({publications.filter((p) => p.kind === "journal").length} journal papers,{" "}
-              {publications.filter((p) => p.kind === "conference").length} conference abstract)
+              {publications.filter((p) => p.kind === "conference").length} conference abstracts)
             </summary>
             <ul>
               {publications.map((p) => (
-                <li key={p.url}>
+                <li key={p.title}>
                   <a href={p.url} target="_blank" rel="noopener noreferrer">
                     {p.title}
                   </a>
+                  {p.authors && <span className="bgMeta">{p.authors}</span>}
                   <span className="bgMeta">
                     {p.venue} · {p.year}
+                    {p.id ? ` · Paper ID ${p.id}` : ""}
                   </span>
                 </li>
               ))}

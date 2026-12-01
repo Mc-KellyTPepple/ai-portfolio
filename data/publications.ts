@@ -4,6 +4,8 @@ export type Publication = {
   year: number;
   url: string;
   kind: "journal" | "conference";
+  authors?: string;
+  id?: string;
 };
 
 // Links supplied by the author; each opens the publisher's or repository's page for the paper.
@@ -63,6 +65,24 @@ export const publications: Publication[] = [
     year: 2022,
     url: "https://zenodo.org/records/15594477",
     kind: "journal",
+  },
+  {
+    title: "Estimating Maternal Mortality Rate in Nigeria using Zero Inflated Count Regression Models",
+    venue: "2nd International Conference on Emerging Trends in Mathematical Sciences & Computing (IEMSC-21), online, 5 to 7 February 2021 (abstract book)",
+    year: 2021,
+    url: "https://cmc.deusto.eus/wp-content/uploads/2021/02/IEMSC-21-AbstractBook-FINAL.pdf",
+    kind: "conference",
+    authors: "Inamete, E. N. H.; Pepple, Mc-Kelly T.; Kalapapa, B. D.",
+    id: "IEMSC-21_paper92",
+  },
+  {
+    title: "Multivariate Modeling of the Impact of Unemployment on Nigeria Economic Growth Using Markov Switching Regression",
+    venue: "2nd International Conference on Emerging Trends in Mathematical Sciences & Computing (IEMSC-21), online, 5 to 7 February 2021 (abstract book)",
+    year: 2021,
+    url: "https://cmc.deusto.eus/wp-content/uploads/2021/02/IEMSC-21-AbstractBook-FINAL.pdf",
+    kind: "conference",
+    authors: "Inamete, E. N. H.; Pepple, Mc-Kelly T.; Aminobiren, Charles O.",
+    id: "IEMSC-21_paper93",
   },
   {
     title: "Energy Efficiency of Model Predictive Control over Proportional-Integral-Plus towards Control of an Air Conditioner",
