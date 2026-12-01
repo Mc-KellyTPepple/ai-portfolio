@@ -8,6 +8,8 @@ const PAGES = [
   "data-analyst",
   "doc-extract",
   "edgar-analyst",
+  "rag-evalkit",
+  "pytorch-pets",
   "habit-tracker",
   "model-lab",
   "plant-disease",
