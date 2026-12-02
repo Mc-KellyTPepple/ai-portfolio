@@ -309,6 +309,17 @@ export default function Home() {
             </ul>
           </details>
 
+          <p className="cvNote">
+            Full publication record:{" "}
+            <a href="https://scholar.google.com/citations?user=Cuec4loAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+              Google Scholar<span className="srOnly"> (opens in a new tab)</span> ↗
+            </a>{" "}
+            ·{" "}
+            <a href="https://www.researchgate.net/profile/Mc-Kelly-Pepple" target="_blank" rel="noopener noreferrer">
+              ResearchGate<span className="srOnly"> (opens in a new tab)</span> ↗
+            </a>
+          </p>
+
           <p className="bgCv">
             <a href={CV_URL} className="btn btnPrimary" download>
               Download the full CV (PDF)
