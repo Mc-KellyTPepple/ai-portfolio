@@ -59,7 +59,7 @@ export default function CaseStudy({ d }: { d: CaseStudyData }) {
 
         <figure className="projectBanner dxHeroImage">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={d.image.src} width={640} height={360} alt={d.image.alt} decoding="async" />
+          <img src={d.image.src} width={1600} height={900} alt={d.image.alt} decoding="async" />
           <figcaption>{d.image.caption}</figcaption>
         </figure>
 

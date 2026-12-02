@@ -28,7 +28,7 @@ const data: CaseStudyData = {
     { label: "Training", value: "GitHub Actions CPU machines" },
   ],
   image: {
-    src: "/thumbs/pytorch-pets-finetune.webp",
+    src: "/pytorch-pets-chart.webp",
     alt: "Bar chart of test accuracy with 95 percent intervals: majority class 2.7, linear probe 85.4, fine-tuned fp32 85.0, fine-tuned INT8 82.9",
     caption: "Test accuracy with 95% intervals, drawn from the run's results file.",
   },

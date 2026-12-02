@@ -28,7 +28,7 @@ const data: CaseStudyData = {
     { label: "Output", value: "JSON summary and a self-contained HTML report" },
   ],
   image: {
-    src: "/thumbs/rag-evalkit.webp",
+    src: "/rag-evalkit-report.webp",
     alt: "Screenshot of the toolkit's report comparing EDGAR Analyst against a closed-book model: 100% correct and cited on answerable questions, 100% correctly declined",
     caption: "The toolkit's own report on the EDGAR Analyst recorded runs.",
   },
