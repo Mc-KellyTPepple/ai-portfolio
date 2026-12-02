@@ -379,7 +379,7 @@ function Scene({ kind, c }: { kind: BannerKind; c: string }) {
 }
 
 const PHOTOS: Partial<Record<BannerKind, { src: string; width: number; height: number; alt: string; caption: string; bg?: string }>> = {
-  plant: { src: "/plant/leaf-comparison.webp", width: 800, height: 534, alt: "A healthy green leaf next to a diseased leaf with yellow and brown spots", caption: "Healthy leaf and diseased leaf, side by side", bg: "linear-gradient(90deg, #e8e8f6, #ffffff)" },
+  plant: { src: "/plant/leaf-comparison.webp", width: 800, height: 400, alt: "A healthy tomato leaf next to a tomato leaf with early blight, showing brown lesions and yellow edges", caption: "Healthy and early-blight tomato leaves from PlantVillage, one of the datasets the model was trained on (Hughes and Salathé, 2015)", bg: "linear-gradient(90deg, #e8e8f6, #ffffff)" },
   animal: { src: "/animal/cat-and-dog.webp", width: 858, height: 536, alt: "A small brown puppy facing an orange kitten", caption: "Cat or dog? The classifier decides" },
 };
 
