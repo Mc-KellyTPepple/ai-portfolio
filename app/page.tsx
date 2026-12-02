@@ -167,7 +167,7 @@ export default function Home() {
             </ul>
 
             <p className="heroDescription">
-              Every project is deployed and open to try, and the newest ones
+              Most projects are deployed and open to try, and the newest ones
               publish their evaluation results, including where they fail.
             </p>
 

@@ -72,6 +72,7 @@ const data: CaseStudyData = {
     "The INT8 search settled on the smallest model within one point of fp32 validation accuracy, and it landed 2.1 points below fp32 on test; a validation tie-break between near-equal sizes would likely have done slightly better.",
     "Latency was measured on shared CI hardware and is not a benchmark.",
   ],
+  codeRequestName: "PyTorch Pets fine-tuning",
 };
 
 export default function Page() {

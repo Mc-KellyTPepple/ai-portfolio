@@ -17,8 +17,8 @@ export default function ContactButton({ email }: { email: string }) {
 
   return (
     <div className="contactActions">
-      <a href={`mailto:${email}`} className="btn btnLight">
-        Get in touch
+      <a href={`mailto:${email}?subject=${encodeURIComponent("Hiring enquiry from your portfolio")}`} className="btn btnLight">
+        Contact me about hiring
       </a>
       <button type="button" onClick={handleCopy} className="copyChip">
         <svg

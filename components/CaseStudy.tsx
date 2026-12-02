@@ -17,6 +17,7 @@ export type CaseStudyData = {
   pointsHeading: string;
   points: { title: string; text: string }[];
   limits: string[];
+  codeRequestName: string;
 };
 
 export default function CaseStudy({ d }: { d: CaseStudyData }) {
@@ -131,6 +132,12 @@ export default function CaseStudy({ d }: { d: CaseStudyData }) {
             <p>Machine learning, computer vision and deployable AI systems, taken from experiment to something you can open and try. Code is available on request.</p>
             <div className="htTryActions">
               <Link href="/#projects" className="btn btnPrimary">All projects</Link>
+              <a
+                href={`mailto:${EMAIL}?subject=${encodeURIComponent(`Code request: ${d.codeRequestName}`)}&body=${encodeURIComponent(`Hello Mc-Kelly,\n\nI saw the ${d.codeRequestName} project on your portfolio and would like to see the code.\n\nMy name and company:\n`)}`}
+                className="btn btnGhost"
+              >
+                Request the code
+              </a>
               <a href={`mailto:${EMAIL}`} className="btn btnGhost">Get in touch</a>
             </div>
           </div>

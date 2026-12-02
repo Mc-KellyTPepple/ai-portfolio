@@ -72,6 +72,7 @@ const data: CaseStudyData = {
     "Number and choice checks are rule-based. Free-text answers are only checked for required phrases, not for meaning.",
     "The live check was 4 questions asked twice (8 requests) and the service appears to cache answers, so the repeat is not independent.",
   ],
+  codeRequestName: "rag-evalkit",
 };
 
 export default function Page() {
