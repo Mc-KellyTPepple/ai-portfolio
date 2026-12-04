@@ -167,8 +167,10 @@ export default function Home() {
             </ul>
 
             <p className="heroDescription">
-              Most projects are deployed and open to try, and the newest ones
-              publish their evaluation results, including where they fail.
+              Building software since 2023, with more than fifteen years of
+              teaching and research behind it. Most projects are deployed and open
+              to try, and the newest ones publish their evaluation results,
+              including where they fail.
             </p>
 
             <div className="heroActions">
@@ -204,8 +206,8 @@ export default function Home() {
               <dt>Public benchmarks used</dt>
             </div>
             <div>
-              <dd className="statsText">Agents &middot; RAG &middot; Vision</dd>
-              <dt>Focus</dt>
+              <dd className="statsText">Since 2023</dd>
+              <dt>Software engineering: agents, RAG and vision</dt>
             </div>
           </dl>
         </section>
@@ -261,8 +263,8 @@ export default function Home() {
             <h2>Research and teaching, applied</h2>
             <p>
               More than fifteen years of teaching, research and technical work in
-              electronic and computer engineering, now focused on building and
-              evaluating AI systems.
+              electronic and computer engineering, and software engineering since
+              2023, now focused on building and evaluating AI systems.
             </p>
           </div>
 
