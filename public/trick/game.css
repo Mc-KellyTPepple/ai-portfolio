@@ -62,3 +62,9 @@
 .tg-mini .tg-verdict { margin-top: 0.4rem; font-size: 0.92rem; }
 #tinyGame button:focus-visible, #tinyGame select:focus-visible, #tinyGame .tg-pre:focus-visible { outline: 2px solid var(--tg-brand); outline-offset: 2px; }
 @media (prefers-reduced-motion: no-preference) { .tg-opt, .tg-tab, .tg-segbtn { transition: border-color 0.15s, background 0.15s; } }
+.tg-how{border:1px solid var(--tg-border);border-radius:12px;padding:.75rem 1rem;margin-bottom:.9rem}
+.tg-howtitle{font-weight:700;margin:0 0 .35rem}
+.tg-how ol{margin:0;padding-left:1.25rem;display:grid;gap:.2rem}
+.tg-settings{margin-top:.6rem}
+.tg-settings summary{cursor:pointer;font-size:.9rem;opacity:.85}
+.tg-settings .tg-ctls{margin-top:.6rem}

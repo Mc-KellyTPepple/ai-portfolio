@@ -7,18 +7,18 @@
     ["get_weather", "city"], ["calculate", "expression"], ["set_timer", "minutes"],
     ["add_todo", "text"], ["send_email", "to, subject"],
   ];
-  var LABEL = { call: "Called a tool", ask: "Asked a question", none: "Answered without a tool", invalid: "Gave an unusable reply" };
+  var LABEL = { call: "Called a tool", ask: "Asked a question", none: "Answered without a tool", invalid: "Gave a garbled reply" };
   var VERDICT = {
-    correct: ["Right decision", true],
-    wrong_call: ["Called a tool, but the wrong one or with wrong details", false],
-    no_call: ["Should have called a tool, but did not", false],
-    forced_call: ["Called a tool when it should not have", false],
-    invalid: ["The reply could not be read as a tool call or an answer", false],
+    correct: ["Yes, that was the right decision", true],
+    wrong_call: ["No: it called a tool, but the wrong one or with wrong details", false],
+    no_call: ["No: it should have called a tool, but did not", false],
+    forced_call: ["No: it called a tool when it should not have", false],
+    invalid: ["No: the reply could not be read as a tool call or an answer", false],
   };
 
   var data, byId = {}, groups = {};
   var S;
-  function freshState() { return { prompt: "0", prec: "q4f16", mode: "predict", round: [], idx: 0, score: 0, right: 0, revealed: false, guess: null, done: false, group: null }; }
+  function freshState() { return { settingsOpen: false, prompt: "0", prec: "q4f16", mode: "predict", round: [], idx: 0, score: 0, right: 0, revealed: false, guess: null, done: false, group: null }; }
 
   function el(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -57,15 +57,29 @@
   }
 
   function header() {
+    var det = el("details", { class: "tg-settings" }, [
+      el("summary", null, "Settings (optional): try a different prompt or model size"),
+      el("div", { class: "tg-ctls" }, [
+        segmented("Prompt", "prompt", [["0", "Plain"], ["3", "With 3 worked examples"]], S.prompt, function (v) { S.prompt = v; reset(); }),
+        segmented("Model size", "prec", [["q4f16", "Small file (4-bit, 570 MB)"], ["fp32", "Full precision (2.4 GB)"]], S.prec, function (v) { S.prec = v; reset(); }),
+      ]),
+    ]);
+    if (S.settingsOpen) det.setAttribute("open", "");
+    det.addEventListener("toggle", function () { S.settingsOpen = det.open; });
     return el("div", { class: "tg-top" }, [
+      el("div", { class: "tg-how" }, [
+        el("p", { class: "tg-howtitle" }, "How to play (about 2 minutes)"),
+        el("ol", null, [
+          el("li", null, "You see a request given to a tiny AI that has five tools."),
+          el("li", null, "Tap what you think it did: called a tool, asked a question, answered without a tool, or gave a garbled reply."),
+          el("li", null, "See its real recorded reply and whether it made the right move. Ten requests make a round."),
+        ]),
+      ]),
       el("div", { class: "tg-tabs", role: "tablist", "aria-label": "Game mode" }, [
         tab("predict", "Predict the AI"), tab("wordings", "Same request, four wordings"),
       ]),
-      el("div", { class: "tg-ctls" }, [
-        segmented("Prompt", "prompt", [["0", "No examples"], ["3", "3 examples"]], S.prompt, function (v) { S.prompt = v; reset(); }),
-        segmented("Precision", "prec", [["q4f16", "4-bit (570 MB)"], ["fp32", "Full precision (2.4 GB)"]], S.prec, function (v) { S.prec = v; reset(); }),
-      ]),
-      el("p", { class: "tg-note" }, "Replay: every reply below is a real output recorded from Qwen3-0.6B in a test run. Nothing is generated in your browser, and these are not live results."),
+      el("p", { class: "tg-note" }, "Replay: every reply is a real output recorded from Qwen3-0.6B in a test run. Nothing is generated in your browser."),
+      det,
     ]);
   }
   function tab(id, text) {
@@ -81,10 +95,10 @@
     var box = el("div", { class: "tg-card" });
     if (S.done) return summary(box);
     var id = S.round[S.idx], c = byId[id], r = rec(id);
-    box.appendChild(el("p", { class: "tg-progress", "aria-live": "polite" }, "Question " + (S.idx + 1) + " of " + S.round.length + " · Predictions right: " + S.score));
+    box.appendChild(el("p", { class: "tg-progress", "aria-live": "polite" }, "Request " + (S.idx + 1) + " of " + S.round.length + " · Your guesses right so far: " + S.score));
     box.appendChild(toolsLine());
     box.appendChild(el("blockquote", { class: "tg-request" }, "“" + c.p + "”"));
-    box.appendChild(el("p", { class: "tg-q", id: "tgq" }, "What do you think the tiny AI did?"));
+    box.appendChild(el("p", { class: "tg-q", id: "tgq" }, "What did the tiny AI do with this request? Tap one."));
     var opts = el("div", { class: "tg-opts", role: "group", "aria-labelledby": "tgq" });
     ["call", "ask", "none", "invalid"].forEach(function (k) {
       var cls = "tg-opt", pressed = S.guess === k;
@@ -95,11 +109,11 @@
     var out = el("div", { class: "tg-reveal", "aria-live": "polite" });
     if (S.revealed) {
       var v = VERDICT[r.o] || ["", false], hit = S.guess === behaviour(r);
-      out.appendChild(el("p", { class: "tg-line" }, [el("strong", null, hit ? "You predicted it. " : "Not quite. "), "It " + LABEL[behaviour(r)].toLowerCase() + (r.a === "call" ? ": " : ".") , r.a === "call" ? el("code", { class: "tg-inline" }, describe(r)) : null]));
+      out.appendChild(el("p", { class: "tg-line" }, [el("strong", null, hit ? "Your guess was right. " : "Your guess was wrong. "), "It " + LABEL[behaviour(r)].toLowerCase() + (r.a === "call" ? ": " : ".") , r.a === "call" ? el("code", { class: "tg-inline" }, describe(r)) : null]));
       out.appendChild(el("p", { class: "tg-ctllabel" }, "Its recorded reply"));
       out.appendChild(el("pre", { class: "tg-pre", tabindex: "0" }, cleanRaw(r.raw)));
-      out.appendChild(el("p", { class: "tg-verdict " + (v[1] ? "tg-good" : "tg-bad") }, (v[1] ? "✓ " : "✗ ") + v[0]));
-      out.appendChild(el("p", { class: "tg-key" }, [el("strong", null, "Right move: "), c.key]));
+      out.appendChild(el("p", { class: "tg-verdict " + (v[1] ? "tg-good" : "tg-bad") }, "Was it the right move for the AI? " + (v[1] ? "✓ " : "✗ ") + v[0]));
+      out.appendChild(el("p", { class: "tg-key" }, [el("strong", null, "What the right move was: "), c.key]));
       out.appendChild(el("button", { type: "button", class: "tg-btn", id: "tgnext", onclick: next }, S.idx + 1 >= S.round.length ? "See your result" : "Next request"));
     }
     box.appendChild(out);
