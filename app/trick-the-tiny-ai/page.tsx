@@ -83,9 +83,9 @@ const game = (
       <p className="eyebrow">Play</p>
       <h2>Can you predict the tiny AI?</h2>
       <p>
-        Ten requests. For each one, guess whether the model calls a tool, asks a question, answers
-        without a tool, or gives a reply that cannot be used. Then see its real recorded reply and
-        whether it made the right decision.
+        A good AI assistant knows when to use a tool, when to ask you a question, and when to just
+        answer. Here is a very small one. Guess what it did with ten real requests, then see its
+        recorded reply.
       </p>
     </div>
     <TinyGameMount />

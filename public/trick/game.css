@@ -68,3 +68,7 @@
 .tg-settings{margin-top:.6rem}
 .tg-settings summary{cursor:pointer;font-size:.9rem;opacity:.85}
 .tg-settings .tg-ctls{margin-top:.6rem}
+.tg-opt{text-align:left;display:flex;flex-direction:column;gap:.1rem}
+.tg-optdesc{font-weight:400;font-size:.85rem;color:var(--tg-muted)}
+.tg-result{font-size:1.15rem;font-weight:800;margin:.2rem 0 .5rem}
+.tg-raw{margin:0 0 .9rem}.tg-raw summary{cursor:pointer;font-size:.9rem;color:var(--tg-muted)}
