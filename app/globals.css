@@ -462,6 +462,7 @@ ul {
   margin: 0 0 2.75rem;
 }
 
+.sectionHeading h1,
 .sectionHeading h2,
 .aboutIntro h2 {
   font-size: clamp(1.8rem, 3.4vw, 2.4rem);
