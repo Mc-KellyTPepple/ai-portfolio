@@ -170,6 +170,7 @@
   function start() {
     root = document.getElementById("tinyGame");
     if (!root) return;
+    root.setAttribute("data-tg-started", "1");
     base = root.getAttribute("data-base") || "/trick/";
     if (!document.querySelector("link[data-tg]")) {
       var l = document.createElement("link");
