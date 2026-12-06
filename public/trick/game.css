@@ -1,0 +1,64 @@
+/* Styles for the Trick the Tiny AI replay game. Uses the site's colour variables, with fallbacks. */
+#tinyGame {
+  --tg-bg: var(--surface, #ffffff);
+  --tg-border: var(--border, #e1e4ea);
+  --tg-fg: var(--foreground, #0f1320);
+  --tg-muted: var(--muted, #566074);
+  --tg-brand: var(--brand, #0e7490);
+  --tg-good: #15803d;
+  --tg-bad: #b91c1c;
+  --tg-soft: rgba(14, 116, 144, 0.08);
+  color: var(--tg-fg);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+@media (prefers-color-scheme: dark) {
+  #tinyGame { --tg-good: #4ade80; --tg-bad: #f87171; --tg-soft: rgba(89, 217, 255, 0.1); }
+}
+#tinyGame * { box-sizing: border-box; }
+.tg-top, .tg-card { background: var(--tg-bg); border: 1px solid var(--tg-border); border-radius: 16px; padding: 1.1rem; }
+.tg-top { margin-bottom: 0.9rem; display: grid; gap: 0.9rem; }
+.tg-tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; }
+.tg-tab { font: inherit; font-weight: 600; color: var(--tg-muted); background: transparent; border: 1px solid var(--tg-border); border-radius: 999px; padding: 0.5rem 0.95rem; cursor: pointer; min-height: 44px; }
+.tg-tab[aria-selected="true"] { color: var(--tg-fg); border-color: var(--tg-brand); background: var(--tg-soft); }
+.tg-ctls { display: grid; gap: 0.7rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .tg-ctls { grid-template-columns: 1fr 1fr; } }
+.tg-ctl { display: grid; gap: 0.3rem; }
+.tg-ctllabel { font-size: 0.8rem; letter-spacing: 0.02em; color: var(--tg-muted); font-weight: 600; }
+.tg-seg { display: flex; border: 1px solid var(--tg-border); border-radius: 12px; overflow: hidden; }
+.tg-segbtn { flex: 1; font: inherit; font-size: 0.92rem; color: var(--tg-muted); background: transparent; border: 0; padding: 0.55rem 0.5rem; cursor: pointer; min-height: 44px; }
+.tg-segbtn + .tg-segbtn { border-left: 1px solid var(--tg-border); }
+.tg-segbtn[aria-pressed="true"] { color: var(--tg-fg); background: var(--tg-soft); font-weight: 600; box-shadow: inset 0 -2px 0 var(--tg-brand); }
+.tg-note { font-size: 0.88rem; color: var(--tg-muted); margin: 0; }
+.tg-progress { margin: 0 0 0.6rem; font-weight: 600; font-size: 0.95rem; }
+.tg-tools { margin: 0 0 0.8rem; display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.tg-chip, .tg-inline { font-family: var(--font-geist-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 0.8rem; background: var(--tg-soft); border: 1px solid var(--tg-border); border-radius: 8px; padding: 0.1rem 0.45rem; overflow-wrap: anywhere; }
+.tg-request { margin: 0 0 1rem; padding: 0.9rem 1rem; border-left: 3px solid var(--tg-brand); background: var(--tg-soft); border-radius: 0 12px 12px 0; font-size: 1.15rem; font-weight: 600; overflow-wrap: anywhere; }
+.tg-q { margin: 0 0 0.5rem; font-weight: 600; }
+.tg-opts { display: grid; gap: 0.5rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .tg-opts { grid-template-columns: 1fr 1fr; } }
+.tg-opt, .tg-btn { font: inherit; font-weight: 600; color: var(--tg-fg); background: transparent; border: 1px solid var(--tg-border); border-radius: 12px; padding: 0.7rem 0.9rem; cursor: pointer; text-align: left; min-height: 48px; }
+.tg-opt:hover:not(:disabled), .tg-tab:hover, .tg-segbtn:hover { border-color: var(--tg-brand); }
+.tg-opt:disabled { cursor: default; opacity: 0.85; }
+.tg-opt.tg-actual { border-color: var(--tg-good); box-shadow: inset 0 0 0 1px var(--tg-good); }
+.tg-opt.tg-wrongguess { border-color: var(--tg-bad); box-shadow: inset 0 0 0 1px var(--tg-bad); }
+.tg-btn { background: var(--tg-brand); color: #fff; border-color: transparent; text-align: center; }
+@media (prefers-color-scheme: dark) { .tg-btn { color: #04202a; } }
+.tg-btn.tg-ghost { background: transparent; color: var(--tg-fg); border-color: var(--tg-border); }
+.tg-reveal { margin-top: 1rem; }
+.tg-line { margin: 0 0 0.6rem; overflow-wrap: anywhere; }
+.tg-pre { margin: 0.2rem 0 0.8rem; padding: 0.75rem 0.9rem; background: var(--tg-soft); border: 1px solid var(--tg-border); border-radius: 12px; font-family: var(--font-geist-mono, ui-monospace, SFMono-Regular, Menlo, monospace); font-size: 0.82rem; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 14rem; overflow: auto; }
+.tg-verdict { margin: 0 0 0.4rem; font-weight: 700; }
+.tg-good { color: var(--tg-good); }
+.tg-bad { color: var(--tg-bad); }
+.tg-key { margin: 0 0 1rem; color: var(--tg-muted); overflow-wrap: anywhere; }
+.tg-h { margin: 0 0 0.6rem; font-size: 1.35rem; }
+.tg-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center; margin: 0.6rem 0 0.9rem; }
+.tg-select { font: inherit; color: var(--tg-fg); background: var(--tg-bg); border: 1px solid var(--tg-border); border-radius: 12px; padding: 0.6rem 0.8rem; min-height: 48px; max-width: 100%; }
+.tg-grid { display: grid; gap: 0.7rem; grid-template-columns: 1fr; }
+@media (min-width: 720px) { .tg-grid { grid-template-columns: 1fr 1fr; } }
+.tg-mini { border: 1px solid var(--tg-border); border-radius: 12px; padding: 0.8rem 0.9rem; }
+.tg-minireq { margin: 0 0 0.4rem; font-weight: 600; overflow-wrap: anywhere; }
+.tg-mini .tg-verdict { margin-top: 0.4rem; font-size: 0.92rem; }
+#tinyGame button:focus-visible, #tinyGame select:focus-visible, #tinyGame .tg-pre:focus-visible { outline: 2px solid var(--tg-brand); outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .tg-opt, .tg-tab, .tg-segbtn { transition: border-color 0.15s, background 0.15s; } }

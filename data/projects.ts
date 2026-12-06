@@ -23,6 +23,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "trick-the-tiny-ai",
+    image: "/thumbs/trick-the-tiny-ai.webp",
+    title: "Trick the Tiny AI",
+    tagline: "Can a very small model tell when not to use a tool?",
+    description:
+      "A playable replay of a pre-registered test: 160 held-out cases, five tools, and a 0.6-billion-parameter model in 4-bit and full precision. In 4-bit with three examples it makes the right call on 98% of clear requests but handles only 40% of requests with a missing detail correctly. Prompt, scoring and predictions were fixed before the run, and the page shows its own limits.",
+    tags: ["Evaluation", "Tool Calling", "On-device AI", "Quantization", "GitHub Actions"],
+    year: "2026",
+    featured: true,
+    url: "/trick-the-tiny-ai",
+    category: "Evaluation & On-device AI",
+    cta: "Play it",
+    accent: "violet",
+  },
+  {
     slug: "model-lab",
     image: "/thumbs/model-lab.webp",
     title: "Model Lab",

@@ -10,7 +10,7 @@ export type CaseStudyData = {
   lead: string;
   stack: string[];
   facts: { label: string; value: string }[];
-  image: { src: string; alt: string; caption: string };
+  image?: { src: string; alt: string; caption: string };
   resultsHeading: string;
   resultsIntro: string;
   table: { head: string[]; rows: string[][]; tableNote?: string };
@@ -20,7 +20,13 @@ export type CaseStudyData = {
   codeRequestName: string;
 };
 
-export default function CaseStudy({ d }: { d: CaseStudyData }) {
+export default function CaseStudy({
+  d,
+  interactive,
+}: {
+  d: CaseStudyData;
+  interactive?: React.ReactNode;
+}) {
   return (
     <>
       <header className="siteHeader">
@@ -57,11 +63,15 @@ export default function CaseStudy({ d }: { d: CaseStudyData }) {
           </dl>
         </section>
 
-        <figure className="projectBanner dxHeroImage">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={d.image.src} width={1600} height={900} alt={d.image.alt} decoding="async" />
-          <figcaption>{d.image.caption}</figcaption>
-        </figure>
+        {interactive}
+
+        {d.image && (
+          <figure className="projectBanner dxHeroImage">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={d.image.src} width={1600} height={900} alt={d.image.alt} decoding="async" />
+            <figcaption>{d.image.caption}</figcaption>
+          </figure>
+        )}
 
         <section id="results" className="section">
           <div className="sectionHeading">

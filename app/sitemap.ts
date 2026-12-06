@@ -10,6 +10,7 @@ const PAGES = [
   "edgar-analyst",
   "rag-evalkit",
   "pytorch-pets",
+  "trick-the-tiny-ai",
   "habit-tracker",
   "model-lab",
   "plant-disease",
