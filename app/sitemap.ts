@@ -13,6 +13,7 @@ const PAGES = [
   "trick-the-tiny-ai",
   "habit-tracker",
   "model-lab",
+  "reliability",
   "plant-disease",
   "voice-to-tasks",
 ];

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import ContactButton from "@/components/ContactButton";
 import HeroPortrait from "@/components/HeroPortrait";
 import Nav from "@/components/Nav";
@@ -234,6 +235,10 @@ export default function Home() {
               />
             ))}
           </div>
+          <p>
+            <Link href="/reliability">See the reliability scorecard</Link>: test and evaluation
+            history for these projects, failures included.
+          </p>
         </section>
 
         <section id="toolkit" className="section">
