@@ -101,8 +101,8 @@ export function MissingDetailChart() {
         })}
         <rect x={190} y={216} width={12} height={12} fill="var(--brand)" rx="2" />
         <text x={208} y={226} fontSize="12" fill="var(--muted)">Held back (asked, or answered in words)</text>
-        <rect x={430} y={216} width={12} height={12} fill="#d97706" rx="2" />
-        <text x={448} y={226} fontSize="12" fill="var(--muted)">Called a tool anyway</text>
+        <rect x={470} y={216} width={12} height={12} fill="#d97706" rx="2" />
+        <text x={488} y={226} fontSize="12" fill="var(--muted)">Called a tool anyway</text>
       </svg>
       <figcaption className="wuCap">
         The 40 requests that were missing a required detail, such as &ldquo;Set a timer.&rdquo; with no
