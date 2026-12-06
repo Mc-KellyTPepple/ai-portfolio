@@ -11,6 +11,7 @@ const PAGES = [
   "rag-evalkit",
   "pytorch-pets",
   "trick-the-tiny-ai",
+  "trick-the-tiny-ai/write-up",
   "habit-tracker",
   "model-lab",
   "reliability",

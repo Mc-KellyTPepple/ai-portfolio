@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import CaseStudy, { type CaseStudyData } from "@/components/CaseStudy";
 import TinyGameMount from "@/components/TinyGameMount";
 
@@ -89,6 +90,10 @@ const game = (
       </p>
     </div>
     <TinyGameMount />
+    <p className="cvNote">
+      Want the full story? <Link href="/trick-the-tiny-ai/write-up">Read the write-up</Link>: how the
+      test was built, six findings with charts, and what went wrong.
+    </p>
   </section>
 );
 

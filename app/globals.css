@@ -2452,3 +2452,25 @@ ul {
   cursor: pointer;
   padding: 0 0.25rem;
 }
+
+/* Write-up article */
+.wu { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+.wu h1 { font-size: clamp(1.9rem, 5vw, 2.8rem); line-height: 1.12; margin: 0.4rem 0 0.8rem; }
+.wu h2 { font-size: clamp(1.35rem, 3.4vw, 1.75rem); line-height: 1.2; margin: 2.6rem 0 0.7rem; }
+.wu h3 { font-size: 1.1rem; margin: 1.6rem 0 0.4rem; }
+.wu p, .wu li { font-size: 1.05rem; line-height: 1.7; color: var(--foreground); }
+.wu p { margin: 0 0 1rem; }
+.wu ul, .wu ol { padding-left: 1.3rem; margin: 0 0 1rem; display: grid; gap: 0.35rem; }
+.wu .wuMeta { color: var(--muted); font-size: 0.95rem; }
+.wu .wuLead { font-size: 1.2rem; color: var(--muted); }
+.wu .wuTldr { border: 1px solid var(--border); background: var(--surface); border-radius: 16px; padding: 1rem 1.2rem; margin: 1.4rem 0 0.5rem; }
+.wu .wuTldr p { margin: 0 0 0.4rem; font-weight: 700; }
+.wu .wuFig { margin: 1.4rem -0.25rem; }
+.wu .wuSvg { width: 100%; height: auto; display: block; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; }
+.wu .wuCap { color: var(--muted); font-size: 0.88rem; line-height: 1.55; margin-top: 0.5rem; }
+.wu .wuTable { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.wu .wuTable th, .wu .wuTable td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; overflow-wrap: anywhere; }
+.wu .wuTableWrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); margin: 1rem 0 1.2rem; }
+.wu code { font-size: 0.92em; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 0.05rem 0.35rem; overflow-wrap: anywhere; }
+.wu .wuCall { border-left: 3px solid var(--brand); padding: 0.1rem 0 0.1rem 1rem; margin: 1.2rem 0; color: var(--foreground); }
+.wu .wuNum { font-variant-numeric: tabular-nums; }
