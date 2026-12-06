@@ -41,7 +41,7 @@ export default function WriteUp() {
           <div className="wuTldr">
             <p>The short version</p>
             <ul>
-              <li>Calling the right tool for a clear request is close to solved at this size (98% for Qwen3-0.6B, 4-bit, with three examples).</li>
+              <li>Calling the right tool for a clear request is mostly fine for the Qwen3 models I tested (98% for Qwen3-0.6B, 4-bit, with three examples).</li>
               <li>Holding back is not. Given a request with a required detail missing, that same setup got it right 40% of the time, and the full-precision version with examples only 18%.</li>
               <li>Worked examples in the prompt made tool calls better and abstention worse. I did not plan to find that, so it is a lead, not a result.</li>
               <li>A well-formed call is not a correct call: &ldquo;set a timer for 3 hours&rdquo; came back as 3 minutes.</li>
@@ -108,7 +108,7 @@ export default function WriteUp() {
 
           <h2>Finding 1: calling is easy, holding back is not</h2>
           <p>
-            Across the setups, the clear requests were mostly fine. The requests missing a detail
+            For the Qwen3 models, the clear requests were mostly fine. The requests missing a detail
             were where the small models broke.
           </p>
           <MissingDetailChart />
@@ -160,8 +160,8 @@ export default function WriteUp() {
           <p>
             Cairo is the one city in my worked examples. <code>12*7</code> is the example written
             in the calculator tool&rsquo;s description. Across the 33 forced calls, Cairo appeared
-            5 times and <code>12*7</code> 3 times. A default of 60 minutes appeared 6 times and
-            invented email addresses several more, which are not copied from anything in the prompt. I
+            5 times and <code>12*7</code> 3 times. A default of 60 minutes appeared 6 times, which is not in the prompt, and made-up email
+            addresses appeared several more. I
             have not tested why, so the copying is an observation, not an explanation. It does
             suggest a cheap safeguard, in the last section.
           </p>
@@ -196,7 +196,8 @@ export default function WriteUp() {
             4-bit 0.6B model called <code>get_weather(&quot;Kigali&quot;)</code> for three of
             them and asked a question for &ldquo;Is it hot in Kigali today?&rdquo;. Looking at
             whole requests, the best setup handled all four wordings of only 21 of 40 requests.
-            A model that is right 76% of the time per case can still be unreliable per request.
+            The full-precision 0.6B model with no examples was right on 76% of cases, yet on all four
+            wordings for only 20 of 40 requests. A model that is right most of the time per case can still be unreliable per request.
             Any evaluation that scores single phrasings will look better than it is.
           </p>
 
@@ -207,7 +208,7 @@ export default function WriteUp() {
             difference was detected, not that none exists. The pattern in Finding 1 is a hint
             that they may behave differently with examples in the prompt. The 1.7B model was not
             significantly better than the 0.6B at 3 examples either (p = 0.63). The two smallest
-            families I tried, Qwen2.5-0.5B and SmolLM2-360M, were not usable for this task in my
+            families I tried, Qwen2.5-0.5B and SmolLM2-360M, scored poorly on this task with my
             prompt, and SmolLM2 only looks good on holding back because it hardly calls anything.
           </p>
 
