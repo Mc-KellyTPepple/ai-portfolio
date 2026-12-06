@@ -6,7 +6,7 @@ type Pt = { name: string; x0?: number; y0?: number; x: number; y: number; dx?: n
 // x = share of the 80 missing-detail and no-tool cases where a tool was called anyway
 // y = share of the 80 clear and tempting cases where the right tool was called with correct arguments
 const POINTS: Pt[] = [
-  { name: "Qwen3-1.7B, 4-bit", x0: 5, y0: 68, x: 28, y: 89, dx: -10, dy: -10, anchor: "end" },
+  { name: "Qwen3-1.7B, 4-bit", x0: 5, y0: 68, x: 28, y: 89, dx: 11, dy: 4, anchor: "start" },
   { name: "Qwen3-0.6B, full precision", x0: 24, y0: 76, x: 46, y: 82.5, dx: 10, dy: -8, anchor: "start" },
   { name: "Qwen3-0.6B, 4-bit", x0: 25, y0: 72.5, x: 33, y: 80.5, dx: 10, dy: 16, anchor: "start" },
   { name: "Llama-3.2-1B", x0: 69, y0: 64, x: 56, y: 62.5, dx: -10, dy: 20, anchor: "end" },
@@ -42,7 +42,7 @@ export function ToolEagernessChart() {
           <text key={v} x={X(v)} y={376} textAnchor="middle" fontSize="12" fill="var(--muted)">{v}%</text>
         ))}
         <rect x={64} y={20} width={X(20) - 64} height={Y(75) - 20} fill="var(--brand)" opacity="0.08" />
-        <text x={70} y={36} fontSize="12" fill="var(--brand)">Ideal: right tool when needed, holds back otherwise</text>
+        <text x={70} y={36} fontSize="12" fill="var(--brand)">Ideal corner</text>
         <text x={336} y={404} textAnchor="middle" fontSize="13" fill="var(--foreground)">Called a tool when it should not have (worse to the right)</text>
         <text transform="translate(16 188) rotate(-90)" textAnchor="middle" fontSize="13" fill="var(--foreground)">Right tool when needed (better up)</text>
         {POINTS.map((p) => (
@@ -91,7 +91,7 @@ export function MissingDetailChart() {
           const y = 18 + i * 52;
           return (
             <g key={m.label}>
-              <text x={0} y={y + 22} fontSize="12.5" fill="var(--foreground)">{m.label}</text>
+              <text x={4} y={y + 22} fontSize="12.5" fill="var(--foreground)">{m.label}</text>
               <rect x={190} y={y} width={m.ok * W} height={32} fill="var(--brand)" rx="3" />
               <rect x={190 + m.ok * W} y={y} width={m.bad * W} height={32} fill="#d97706" rx="3" />
               <text x={190 + m.ok * W / 2} y={y + 21} textAnchor="middle" fontSize="13" fontWeight="700" fill="#fff">{m.ok}</text>
