@@ -85,6 +85,11 @@ export default function ProjectCard({ project, index, featured = false }: Projec
               <span className="srOnly"> (opens in a new tab)</span>
             </a>
           )}
+          {project.secondary && (
+            <Link href={project.secondary.href} className="pcSource">
+              {project.secondary.label}
+            </Link>
+          )}
           {project.repo && (
             <a href={project.repo} target="_blank" rel="noopener noreferrer" className="pcSource">
               <GitHubIcon />

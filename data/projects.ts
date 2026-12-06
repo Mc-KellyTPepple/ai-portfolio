@@ -19,6 +19,8 @@ export type Project = {
   repo?: string;
   /** Optional small picture shown in the card (16:9, from public/thumbs) */
   image?: string;
+  /** Optional second link shown beside the main button */
+  secondary?: { label: string; href: string };
 };
 
 export const projects: Project[] = [
@@ -36,6 +38,7 @@ export const projects: Project[] = [
     category: "Evaluation & On-device AI",
     cta: "Play it",
     accent: "violet",
+    secondary: { label: "Read the case study", href: "/trick-the-tiny-ai/write-up" },
   },
   {
     slug: "edgar-analyst",

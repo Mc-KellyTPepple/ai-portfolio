@@ -178,6 +178,9 @@ export default function Home() {
               <a href="#projects" className="btn btnPrimary">
                 View projects
               </a>
+              <Link href="/trick-the-tiny-ai/write-up" className="btn btnGhost">
+                Read the case study
+              </Link>
               <a href="#contact" className="btn btnGhost">
                 Contact me
               </a>
