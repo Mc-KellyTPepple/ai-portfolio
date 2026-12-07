@@ -18,11 +18,11 @@ export default function ReliabilityPage() {
     list.map((r) => (
       <tr key={r.project + r.workflow}>
         <th scope="row">{r.project}</th>
-        <td>{r.what}</td>
-        <td>{r.passed} of {r.runs}</td>
-        <td>{r.failed + r.other}</td>
-        <td>{r.period}</td>
-        <td>{r.last === "passed" ? "Passed" : "Failed"}</td>
+        <td data-label="What it runs">{r.what}</td>
+        <td data-label="Passed">{r.passed} of {r.runs}</td>
+        <td data-label="Not passed">{r.failed + r.other}</td>
+        <td data-label="Period">{r.period}</td>
+        <td data-label="Latest run">{r.last === "passed" ? "Passed" : "Failed"}</td>
       </tr>
     ));
   const head = (
@@ -73,7 +73,7 @@ export default function ReliabilityPage() {
             <p>These re-run the project&rsquo;s own benchmark on a daily schedule, plus any runs I started by hand.</p>
           </div>
           <div className="toolkitCard eaTableWrap">
-            <table className="eaTable">{head}<tbody>{rows(sched)}</tbody></table>
+            <table className="eaTable relTable">{head}<tbody>{rows(sched)}</tbody></table>
           </div>
         </section>
 
@@ -83,7 +83,7 @@ export default function ReliabilityPage() {
             <p>These run when code is pushed. The failures are mostly from while a project was being built.</p>
           </div>
           <div className="toolkitCard eaTableWrap">
-            <table className="eaTable">{head}<tbody>{rows(scorecard.filter((r) => !r.scheduled))}</tbody></table>
+            <table className="eaTable relTable">{head}<tbody>{rows(scorecard.filter((r) => !r.scheduled))}</tbody></table>
           </div>
         </section>
 

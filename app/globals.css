@@ -2515,3 +2515,14 @@ ul {
 .fdVerdict[data-ok="yes"] { background: rgba(22, 163, 74, 0.14); }
 .fdVerdict[data-ok="no"] { background: rgba(220, 38, 38, 0.12); }
 .fdNote { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
+
+/* Reliability tables: stack each row as a small card on phones so no column is cut off */
+@media (max-width: 640px) {
+  .relTable, .relTable tbody, .relTable tr, .relTable th, .relTable td { display: block; width: 100%; }
+  .relTable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .relTable tr { padding: 0.9rem 0; border-bottom: 1px solid var(--border); }
+  .relTable tr:last-child { border-bottom: 0; }
+  .relTable th[scope="row"] { padding: 0 0 0.4rem; font-size: 1rem; color: var(--foreground); }
+  .relTable td { display: flex; justify-content: space-between; gap: 1rem; padding: 0.2rem 0; text-align: right; }
+  .relTable td::before { content: attr(data-label); color: var(--muted); text-align: left; flex: none; }
+}
