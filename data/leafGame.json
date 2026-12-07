@@ -1,0 +1,433 @@
+{
+ "items": [
+  {
+   "img": "11.jpg",
+   "truth": "Potato Late Blight",
+   "options": [
+    "Potato Late Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mold",
+    "Potato Early Blight"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.764
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.201
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.004
+    }
+   ],
+   "modelRight": true,
+   "title": "Potato Late Blight.JPG",
+   "author": "Bj\u00f6rn Andersson (SLU)",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Potato_Late_Blight.JPG"
+  },
+  {
+   "img": "12.jpg",
+   "truth": "Potato Late Blight",
+   "options": [
+    "Potato Early Blight",
+    "Potato Late Blight",
+    "Tomato Late Blight",
+    "Cedar Apple Rust"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.747
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.19
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.01
+    }
+   ],
+   "modelRight": true,
+   "title": "Phytophthora infestans on potato leaf 2.jpg",
+   "author": "Mary Ann Hansen, Virginia Polytechnic Institute and State University, United Sta",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Phytophthora_infestans_on_potato_leaf_2.jpg"
+  },
+  {
+   "img": "22.jpg",
+   "truth": "Squash Powdery Mildew",
+   "options": [
+    "Squash Powdery Mildew",
+    "Healthy Grape",
+    "Potato Late Blight",
+    "Healthy Soybean"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Healthy Soybean",
+     "label": "Soybean___healthy",
+     "p": 0.654
+    },
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.172
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.065
+    }
+   ],
+   "modelRight": false,
+   "title": "K\u00fcrbis-Cucurbita-Echter Mehltau-Golovinomyces-4-JS.jpg",
+   "author": "Schlaghecken Josef",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbis-Cucurbita-Echter_Mehltau-Golovinomyces-4-JS.jpg"
+  },
+  {
+   "img": "21.jpg",
+   "truth": "Squash Powdery Mildew",
+   "options": [
+    "Tomato Leaf Mold",
+    "Squash Powdery Mildew",
+    "Tomato Mosaic Virus",
+    "Tomato Bacterial Spot"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.968
+    },
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.002
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.002
+    }
+   ],
+   "modelRight": true,
+   "title": "Powdery mildew 9.jpg",
+   "author": "Dmitry Brant",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Powdery_mildew_9.jpg"
+  },
+  {
+   "img": "23.jpg",
+   "truth": "Tomato Spider Mites",
+   "options": [
+    "Tomato Spider Mites",
+    "Tomato Bacterial Spot",
+    "Tomato Mosaic Virus",
+    "Squash Powdery Mildew"
+   ],
+   "level": "low",
+   "top": [
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.337
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.145
+    },
+    {
+     "name": "Squash Powdery Mildew",
+     "label": "Squash___Powdery_mildew",
+     "p": 0.103
+    }
+   ],
+   "modelRight": false,
+   "title": "Solanum lycopersicum leaves with spider mite or thrips damage in Dnipro by baby-bear.org.jpg",
+   "author": "Natalka Ukraine (baby-bear.org)",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Solanum_lycopersicum_leaves_with_spider_mite_or_thrips_damage_in_Dnipro_by_baby-bear.org.jpg"
+  },
+  {
+   "img": "10.jpg",
+   "truth": "Potato Late Blight",
+   "options": [
+    "Potato Late Blight",
+    "Tomato Leaf Mold",
+    "Tomato Late Blight",
+    "Potato Early Blight"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.557
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.383
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.01
+    }
+   ],
+   "modelRight": true,
+   "title": "Late blight on potato leaf 2.jpg",
+   "author": "Howard F. Schwartz, Colorado State University, United States",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Late_blight_on_potato_leaf_2.jpg"
+  },
+  {
+   "img": "16.jpg",
+   "truth": "Tomato Late Blight",
+   "options": [
+    "Potato Early Blight",
+    "Potato Late Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mold"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.85
+    },
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.058
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.051
+    }
+   ],
+   "modelRight": true,
+   "title": "Late blight on tomato leaf (7871756748).jpg",
+   "author": "Dwight Sipler from Stow, MA, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Late_blight_on_tomato_leaf_(7871756748).jpg"
+  },
+  {
+   "img": "17.jpg",
+   "truth": "Tomato Leaf Mold",
+   "options": [
+    "Tomato Leaf Mold",
+    "Tomato Yellow Leaf Curl Virus",
+    "Tomato Mosaic Virus",
+    "Tomato Bacterial Spot"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Leaf Mold",
+     "label": "Tomato___Leaf_Mold",
+     "p": 0.946
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.023
+    },
+    {
+     "name": "Tomato Mosaic Virus",
+     "label": "Tomato___Tomato_mosaic_virus",
+     "p": 0.003
+    }
+   ],
+   "modelRight": true,
+   "title": "Tomaat bladvlekkenziekte.jpg",
+   "author": "Rasbak at Dutch Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomaat_bladvlekkenziekte.jpg"
+  },
+  {
+   "img": "08.jpg",
+   "truth": "Grape Black Rot",
+   "options": [
+    "Grape Black Rot",
+    "Cedar Apple Rust",
+    "Squash Powdery Mildew",
+    "Healthy Grape"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Grape Black Rot",
+     "label": "Grape___Black_rot",
+     "p": 0.974
+    },
+    {
+     "name": "Healthy Grape",
+     "label": "Grape___healthy",
+     "p": 0.004
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.001
+    }
+   ],
+   "modelRight": true,
+   "title": "Guignardia bidwellii (black rot) 2.jpg",
+   "author": "Clemson University - USDA Cooperative Extension Slide Series, United States",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Guignardia_bidwellii_(black_rot)_2.jpg"
+  },
+  {
+   "img": "18.jpg",
+   "truth": "Tomato Septoria Leaf Spot",
+   "options": [
+    "Potato Early Blight",
+    "Tomato Septoria Leaf Spot",
+    "Cedar Apple Rust",
+    "Tomato Bacterial Spot"
+   ],
+   "level": "high",
+   "top": [
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.827
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.068
+    },
+    {
+     "name": "Cedar Apple Rust",
+     "label": "Apple___Cedar_apple_rust",
+     "p": 0.035
+    }
+   ],
+   "modelRight": true,
+   "title": "Septoria leaf spot symptoms on tomato leaf (Septoria lycopersici on Solanum lycopersicum leaf).jpg",
+   "author": "MerielGJones",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Septoria_leaf_spot_symptoms_on_tomato_leaf_(Septoria_lycopersici_on_Solanum_lycopersicum_leaf).jpg"
+  },
+  {
+   "img": "15.jpg",
+   "truth": "Tomato Late Blight",
+   "options": [
+    "Potato Late Blight",
+    "Tomato Late Blight",
+    "Tomato Leaf Mold",
+    "Potato Early Blight"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.45
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.383
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.117
+    }
+   ],
+   "modelRight": false,
+   "title": "Tomato late blight leaf sporulating lesions 1 (5816170621).jpg",
+   "author": "Scot Nelson from Honolulu, Hawaii, USA",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_sporulating_lesions_1_(5816170621).jpg"
+  },
+  {
+   "img": "14.jpg",
+   "truth": "Tomato Late Blight",
+   "options": [
+    "Potato Late Blight",
+    "Potato Early Blight",
+    "Tomato Early Blight",
+    "Tomato Late Blight"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Potato Late Blight",
+     "label": "Potato___Late_blight",
+     "p": 0.512
+    },
+    {
+     "name": "Tomato Late Blight",
+     "label": "Tomato___Late_blight",
+     "p": 0.281
+    },
+    {
+     "name": "Potato Early Blight",
+     "label": "Potato___Early_blight",
+     "p": 0.089
+    }
+   ],
+   "modelRight": false,
+   "title": "Tomato late blight leaf curl 2 (5816171413).jpg",
+   "author": "Scot Nelson from Honolulu, Hawaii, USA",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tomato_late_blight_leaf_curl_2_(5816171413).jpg"
+  },
+  {
+   "img": "19.jpg",
+   "truth": "Tomato Septoria Leaf Spot",
+   "options": [
+    "Potato Early Blight",
+    "Tomato Early Blight",
+    "Tomato Septoria Leaf Spot",
+    "Tomato Bacterial Spot"
+   ],
+   "level": "medium",
+   "top": [
+    {
+     "name": "Tomato Early Blight",
+     "label": "Tomato___Early_blight",
+     "p": 0.542
+    },
+    {
+     "name": "Tomato Bacterial Spot",
+     "label": "Tomato___Bacterial_spot",
+     "p": 0.403
+    },
+    {
+     "name": "Tomato Septoria Leaf Spot",
+     "label": "Tomato___Septoria_leaf_spot",
+     "p": 0.023
+    }
+   ],
+   "modelRight": false,
+   "title": "Septoria lycopersici malagutii leaf spot on tomato leaf.jpg",
+   "author": "Dr Parthasarathy Seethapathy, Tamil Nadu Agricultural University, Bugwood.org",
+   "license": "CC BY 3.0 us",
+   "page": "https://commons.wikimedia.org/wiki/File:Septoria_lycopersici_malagutii_leaf_spot_on_tomato_leaf.jpg"
+  }
+ ]
+}

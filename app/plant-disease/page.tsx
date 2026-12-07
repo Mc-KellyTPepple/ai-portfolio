@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import LeafGame from "@/components/LeafGame";
 import DemoPage from "@/components/DemoPage";
 import { plantDisease as demo } from "@/data/demos";
 
@@ -15,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function PlantDiseasePage() {
-  return <DemoPage demo={demo} />;
+  return <DemoPage demo={demo} after={<LeafGame />} />;
 }
