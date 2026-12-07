@@ -386,7 +386,7 @@ const PHOTOS: Partial<Record<BannerKind, { src: string; width: number; height: n
 const CONCEPTS: Partial<Record<BannerKind, { src: string; alt: string; real?: boolean }>> = {
   voice: { src: "/demo-shots/voice.webp", real: true, alt: "Screenshot of the live Voice to Tasks demo: a meeting turned into one decision, two action items with owners and an open question, each with its evidence" },
   lab: { src: "/demo-shots/lab.webp", real: true, alt: "Screenshot of the live Model Lab demo: a result of 74.3% against a 54.7% baseline, and a suspected leaked column caught (99.0% with it, 68.5% without)" },
-  rag: { src: "/ask-your-files/banner.webp", alt: "Concept artwork: documents flowing through a retrieval pipeline into a chat window that answers a question with cited sources" },
+  rag: { src: "/demo-shots/rag.webp", real: true, alt: "Screenshot of the live Ask Your Files app: an empty demo workspace with an Add files box, a note on the 3-file 5 MB limit and a question box" },
 };
 
 export default function ProjectBanner({ kind }: { kind: BannerKind }) {

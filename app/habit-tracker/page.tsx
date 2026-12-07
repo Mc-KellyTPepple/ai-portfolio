@@ -154,13 +154,13 @@ export default function HabitTrackerPage() {
         <figure className="projectBanner dxHeroImage">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/habit-tracker/banner.webp"
-            width={1600}
-            height={900}
-            alt="Concept artwork: a habit tracker on a laptop and a phone showing a list of daily habits with streaks and progress"
+            src="/demo-shots/habit.webp"
+            width={960}
+            height={638}
+            alt="Screenshot of the live Habit Pings app: a signed-in account with its devices listed, a browser and an Android app, each switched on"
             decoding="async"
           />
-          <figcaption>Concept artwork. The live app is linked above.</figcaption>
+          <figcaption>Real screenshot of the live app (account email cropped out), taken 7 December 2026.</figcaption>
         </figure>
 
         <section id="how" className="section">
