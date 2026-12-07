@@ -32,7 +32,7 @@ const personSchema = {
     "Node.js",
   ],
   url: "https://mckelly-pepple.vercel.app",
-  sameAs: [SOCIAL.github, SOCIAL.linkedin],
+  sameAs: [SOCIAL.github, SOCIAL.linkedin, "https://scholar.google.com/citations?user=Cuec4loAAAAJ", "https://www.researchgate.net/profile/Mc-Kelly-Pepple", "https://orcid.org/0009-0003-6576-9718"],
 };
 
 type BackgroundItem = { head: string; meta?: string; text?: string; url?: string };
@@ -335,6 +335,10 @@ export default function Home() {
             ·{" "}
             <a href="https://www.researchgate.net/profile/Mc-Kelly-Pepple" target="_blank" rel="noopener noreferrer">
               ResearchGate<span className="srOnly"> (opens in a new tab)</span> ↗
+            </a>{" "}
+            ·{" "}
+            <a href="https://orcid.org/0009-0003-6576-9718" target="_blank" rel="noopener noreferrer">
+              ORCID<span className="srOnly"> (opens in a new tab)</span> ↗
             </a>
           </p>
 
