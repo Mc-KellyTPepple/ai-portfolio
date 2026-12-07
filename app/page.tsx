@@ -189,6 +189,14 @@ export default function Home() {
                 <span className="srOnly"> (PDF)</span>
               </a>
             </div>
+            <p className="heroStart">
+              <strong>New here? Start with:</strong>{" "}
+              <Link href="/trick-the-tiny-ai">Play Trick the Tiny AI</Link>
+              {" · "}
+              <Link href="/edgar-analyst">Ask a 10-K question</Link>
+              {" · "}
+              <Link href="/reliability">See the reliability scorecard</Link>
+            </p>
 
             <SocialLinks variant="labeled" className="heroSocial" />
 
