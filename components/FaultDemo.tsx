@@ -60,8 +60,7 @@ export default function FaultDemo() {
           {planted && !harmless && !shown.passed && <p className="fdNote">A fault the checks missed would show as &quot;Passes&quot; here. On these 5 questions every planted fault was caught.</p>}
         </div>
         <p className="fdNote">
-          On the full set, <code>evalkit selftest</code> plants faults into all 342 passing answers; the table further down this page has the catch
-          rates and the false-alarm rate. Five questions is a demonstration, not a measurement.
+          On the full set, <code>evalkit selftest</code> plants faults into all 342 passing answers: every planted fault was flagged (for example 246 of 246 wrong numbers and 328 of 328 dropped citations) and 0 of 328 harmless rewordings raised a false alarm. It is run on the same recorded answers it is checking, so it shows the checks work on these cases, not on every app. Five questions is a demonstration, not a measurement.
         </p>
       </div>
     </section>
