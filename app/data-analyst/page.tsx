@@ -117,13 +117,13 @@ export default function DataAnalystPage() {
         <figure className="projectBanner dxHeroImage">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/data-analyst/banner.webp"
-            width={1600}
-            height={900}
-            alt="Concept artwork: a laptop showing a sales dashboard and a chat window where a plain-English question returns a table of monthly sales"
+            src="/demo-shots/analyst.webp"
+            width={1400}
+            height={997}
+            alt="Screenshot of the live Data Analyst demo: the question 'What are the top 5 products by revenue?' answered with a bar chart and a table of five products"
             decoding="async"
           />
-          <figcaption>Concept artwork. The live demo below is the real thing.</figcaption>
+          <figcaption>Real screenshot of the live demo, taken 7 December 2026.</figcaption>
         </figure>
 
         <section id="try" className="section">

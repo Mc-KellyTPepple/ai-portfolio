@@ -133,13 +133,13 @@ export default function EdgarAnalystPage() {
         <figure className="projectBanner dxHeroImage">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/edgar-analyst/banner.webp"
-            width={1600}
-            height={900}
-            alt="Concept artwork: a stack of financial reports beside a laptop showing charts, with filing documents linked to a central analysis node"
+            src="/demo-shots/edgar.webp"
+            width={1400}
+            height={997}
+            alt="Screenshot of the live EDGAR Analyst demo: NVIDIA's net profit margin question answered as 48.85% with the cited filing number"
             decoding="async"
           />
-          <figcaption>Concept artwork. The live demo below is the real thing.</figcaption>
+          <figcaption>Real screenshot of the live demo, taken 7 December 2026.</figcaption>
         </figure>
 
         <section id="try" className="section">

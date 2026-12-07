@@ -383,9 +383,9 @@ const PHOTOS: Partial<Record<BannerKind, { src: string; width: number; height: n
   animal: { src: "/animal/cat-and-dog.webp", width: 858, height: 536, alt: "A small brown puppy facing an orange kitten", caption: "Cat or dog? The classifier decides" },
 };
 
-const CONCEPTS: Partial<Record<BannerKind, { src: string; alt: string }>> = {
-  voice: { src: "/voice-to-tasks/banner.webp", alt: "Concept artwork: a man speaking to his laptop while floating cards show the recording, the summary and a to-do list produced from his words" },
-  lab: { src: "/model-lab/banner.webp", alt: "Concept artwork: the Model Lab page open on a laptop, showing a training results card with a test score, a baseline and a leak check, above a row of its features" },
+const CONCEPTS: Partial<Record<BannerKind, { src: string; alt: string; real?: boolean }>> = {
+  voice: { src: "/demo-shots/voice.webp", real: true, alt: "Screenshot of the live Voice to Tasks demo: a meeting turned into one decision, two action items with owners and an open question, each with its evidence" },
+  lab: { src: "/demo-shots/lab.webp", real: true, alt: "Screenshot of the live Model Lab demo: a result of 74.3% against a 54.7% baseline, and a suspected leaked column caught (99.0% with it, 68.5% without)" },
   rag: { src: "/ask-your-files/banner.webp", alt: "Concept artwork: documents flowing through a retrieval pipeline into a chat window that answers a question with cited sources" },
 };
 
@@ -395,8 +395,8 @@ export default function ProjectBanner({ kind }: { kind: BannerKind }) {
     return (
       <figure className="projectBanner dxHeroImage">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={concept.src} width={1600} height={900} alt={concept.alt} decoding="async" />
-        <figcaption>Concept artwork. The live demo below is the real thing.</figcaption>
+        <img src={concept.src} width={concept.real ? 1400 : 1600} height={concept.real ? 997 : 900} alt={concept.alt} decoding="async" />
+        <figcaption>{concept.real ? "Real screenshot of the live demo, taken 7 December 2026." : "Concept artwork. The live demo below is the real thing."}</figcaption>
       </figure>
     );
   }

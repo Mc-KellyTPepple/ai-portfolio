@@ -128,13 +128,13 @@ export default function DocExtractPage() {
         <figure className="projectBanner dxHeroImage">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/doc-extract/banner.webp"
-            width={1600}
-            height={900}
-            alt="Concept artwork: an invoice on a desk next to a laptop showing a document being uploaded, processed and returned as structured JSON"
+            src="/demo-shots/docextract.webp"
+            width={1400}
+            height={997}
+            alt="Screenshot of the live Doc Extract demo: a misprinted invoice flagged 'Needs review' with a verification report showing the total does not add up"
             decoding="async"
           />
-          <figcaption>Concept artwork. The live demo below is the real thing.</figcaption>
+          <figcaption>Real screenshot of the live demo, taken 7 December 2026.</figcaption>
         </figure>
 
         <section id="try" className="section">
