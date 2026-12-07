@@ -2499,3 +2499,19 @@ ul {
 .pqDone { display: grid; gap: 0.8rem; justify-items: start; }
 .pqNote { margin: 1rem 0 0; color: var(--muted); font-size: 0.78rem; line-height: 1.5; }
 @media (max-width: 520px) { .pqOpts { grid-template-columns: 1fr; } }
+
+/* rag-evalkit plant-a-fault demo */
+.fdCard { max-width: 760px; padding: 1.25rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+.fdLabel { display: block; margin: 0 0 0.4rem; font-weight: 600; font-size: 0.9rem; }
+.fdSelect { width: 100%; padding: 0.65rem; border: 1px solid var(--border); border-radius: 0.6rem; background: transparent; color: var(--foreground); font: inherit; margin-bottom: 1rem; }
+.fdBtns { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+.fdBtn { padding: 0.5rem 0.8rem; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--foreground); font: inherit; font-size: 0.86rem; cursor: pointer; }
+.fdBtn[aria-pressed="true"] { border-color: var(--brand); background: color-mix(in srgb, var(--brand) 14%, transparent); font-weight: 600; }
+.fdOut { padding: 1rem; border: 1px solid var(--border); border-radius: 12px; }
+.fdQ { margin: 0 0 0.6rem; font-weight: 600; }
+.fdAns { margin: 0; padding: 0.7rem; border-radius: 8px; background: color-mix(in srgb, var(--foreground) 6%, transparent); white-space: pre-wrap; font-size: 0.88rem; }
+.fdCites { margin: 0.5rem 0; color: var(--muted); font-size: 0.84rem; overflow-wrap: anywhere; }
+.fdVerdict { margin: 0; padding: 0.55rem 0.8rem; border-radius: 8px; font-weight: 600; }
+.fdVerdict[data-ok="yes"] { background: rgba(22, 163, 74, 0.14); }
+.fdVerdict[data-ok="no"] { background: rgba(220, 38, 38, 0.12); }
+.fdNote { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.8rem; line-height: 1.5; }
