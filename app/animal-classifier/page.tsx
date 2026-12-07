@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import FoolIt from "@/components/FoolIt";
 import DemoPage from "@/components/DemoPage";
 import { animalClassifier as demo } from "@/data/demos";
 
@@ -15,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function AnimalClassifierPage() {
-  return <DemoPage demo={demo} />;
+  return <DemoPage demo={demo} after={<FoolIt />} />;
 }

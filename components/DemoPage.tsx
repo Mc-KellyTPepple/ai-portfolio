@@ -12,7 +12,7 @@ const BANNERS: Record<string, BannerKind> = {
 
 const EMAIL = "mckelly2014@gmail.com";
 
-export default function DemoPage({ demo }: { demo: Demo }) {
+export default function DemoPage({ demo, after }: { demo: Demo; after?: React.ReactNode }) {
   return (
     <>
       <header className="siteHeader">
@@ -95,6 +95,8 @@ export default function DemoPage({ demo }: { demo: Demo }) {
             }
           />
         </section>
+
+        {after}
 
         <section className="section">
           <div className="sectionHeading">

@@ -1,0 +1,247 @@
+{
+ "classes": [
+  "bird",
+  "cat",
+  "dog"
+ ],
+ "items": [
+  {
+   "img": "bird1.jpg",
+   "kind": "bird",
+   "title": "File:Mourning dove perched (61179).jpg",
+   "author": "Rhododendrites",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mourning_dove_perched_(61179).jpg",
+   "probs": {
+    "bird": 0.901,
+    "cat": 0.052,
+    "dog": 0.047
+   },
+   "inClass": true
+  },
+  {
+   "img": "dog2.jpg",
+   "kind": "dog",
+   "title": "File:Domestic dog in Ericeira, Portugal 048.jpg",
+   "author": "TailsAndTrailsArchive",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Domestic_dog_in_Ericeira,_Portugal_048.jpg",
+   "probs": {
+    "bird": 0.041,
+    "cat": 0.038,
+    "dog": 0.921
+   },
+   "inClass": true
+  },
+  {
+   "img": "wolf1.jpg",
+   "kind": "wolf",
+   "title": "File:Front view of a resting Canis lupus ssp.jpg",
+   "author": "Gary Kramer",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Front_view_of_a_resting_Canis_lupus_ssp.jpg",
+   "probs": {
+    "bird": 0.128,
+    "cat": 0.114,
+    "dog": 0.759
+   },
+   "inClass": false
+  },
+  {
+   "img": "wolf2.jpg",
+   "kind": "wolf",
+   "title": "File:Mexican Wolf 2 yfb-edit 1.jpg",
+   "author": "Clark, Jim (U.S. Fish and Wildlife Service)",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Mexican_Wolf_2_yfb-edit_1.jpg",
+   "probs": {
+    "bird": 0.127,
+    "cat": 0.023,
+    "dog": 0.85
+   },
+   "inClass": false
+  },
+  {
+   "img": "fox1.jpg",
+   "kind": "fox",
+   "title": "File:Red Fox drinking from a lake in Gennevilliers, France.jpg",
+   "author": "Alexis Lours",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Fox_drinking_from_a_lake_in_Gennevilliers,_France.jpg",
+   "probs": {
+    "bird": 0.24,
+    "cat": 0.055,
+    "dog": 0.704
+   },
+   "inClass": false
+  },
+  {
+   "img": "squirrel1.jpg",
+   "kind": "squirrel",
+   "title": "File:Squirrel posing.jpg",
+   "author": "Peter Trimming",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Squirrel_posing.jpg",
+   "probs": {
+    "bird": 0.303,
+    "cat": 0.432,
+    "dog": 0.265
+   },
+   "inClass": false
+  },
+  {
+   "img": "penguin1.jpg",
+   "kind": "penguin",
+   "title": "File:Adelie penguins in the South Shetland Islands.jpg",
+   "author": "ravas51",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Adelie_penguins_in_the_South_Shetland_Islands.jpg",
+   "probs": {
+    "bird": 0.187,
+    "cat": 0.087,
+    "dog": 0.727
+   },
+   "inClass": false
+  },
+  {
+   "img": "lion2.jpg",
+   "kind": "lion",
+   "title": "File:Lion male.jpg",
+   "author": "Byrdyak",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lion_male.jpg",
+   "probs": {
+    "bird": 0.235,
+    "cat": 0.155,
+    "dog": 0.61
+   },
+   "inClass": false
+  },
+  {
+   "img": "rabbit2.jpg",
+   "kind": "rabbit",
+   "title": "File:Rabbit (Oryctolagus cuniculus) Skomer.jpg",
+   "author": "Charles J. Sharp",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rabbit_(Oryctolagus_cuniculus)_Skomer.jpg",
+   "probs": {
+    "bird": 0.913,
+    "cat": 0.061,
+    "dog": 0.026
+   },
+   "inClass": false
+  },
+  {
+   "img": "lion1.jpg",
+   "kind": "lion",
+   "title": "File:Lion waiting in Namibia.jpg",
+   "author": "Kevin Pluck",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Lion_waiting_in_Namibia.jpg",
+   "probs": {
+    "bird": 0.261,
+    "cat": 0.029,
+    "dog": 0.71
+   },
+   "inClass": false
+  },
+  {
+   "img": "fox2.jpg",
+   "kind": "fox",
+   "title": "File:Red fox catches a vole - Tolyatti, Russia.jpg",
+   "author": "Andrey Gulivanov",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_fox_catches_a_vole_-_Tolyatti,_Russia.jpg",
+   "probs": {
+    "bird": 0.396,
+    "cat": 0.175,
+    "dog": 0.429
+   },
+   "inClass": false
+  },
+  {
+   "img": "cat2.jpg",
+   "kind": "cat",
+   "title": "File:Cat playing with a lizard.jpg",
+   "author": "Basile Morin",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_playing_with_a_lizard.jpg",
+   "probs": {
+    "bird": 0.068,
+    "cat": 0.373,
+    "dog": 0.559
+   },
+   "inClass": true
+  },
+  {
+   "img": "cat1.jpg",
+   "kind": "cat",
+   "title": "File:Felis catus-cat on snow.jpg",
+   "author": "Von.grzanka",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Felis_catus-cat_on_snow.jpg",
+   "probs": {
+    "bird": 0.095,
+    "cat": 0.75,
+    "dog": 0.155
+   },
+   "inClass": true
+  },
+  {
+   "img": "penguin2.jpg",
+   "kind": "penguin",
+   "title": "File:Penguin in Antarctica jumping out of the water.jpg",
+   "author": "Christopher Michel",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Penguin_in_Antarctica_jumping_out_of_the_water.jpg",
+   "probs": {
+    "bird": 0.919,
+    "cat": 0.041,
+    "dog": 0.039
+   },
+   "inClass": false
+  },
+  {
+   "img": "horse1.jpg",
+   "kind": "horse",
+   "title": "File:Horse December 2014-1.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Horse_December_2014-1.jpg",
+   "probs": {
+    "bird": 0.855,
+    "cat": 0.088,
+    "dog": 0.057
+   },
+   "inClass": false
+  },
+  {
+   "img": "bird2.jpg",
+   "kind": "bird",
+   "title": "File:Small bird perching on a branch.jpg",
+   "author": "Laitche",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Small_bird_perching_on_a_branch.jpg",
+   "probs": {
+    "bird": 0.907,
+    "cat": 0.046,
+    "dog": 0.047
+   },
+   "inClass": true
+  },
+  {
+   "img": "squirrel2.jpg",
+   "kind": "squirrel",
+   "title": "File:Eastern Grey Squirrel in St James's Park, London - Nov 2006 edit.jpg",
+   "author": "Diliff",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Eastern_Grey_Squirrel_in_St_James%27s_Park,_London_-_Nov_2006_edit.jpg",
+   "probs": {
+    "bird": 0.476,
+    "cat": 0.343,
+    "dog": 0.181
+   },
+   "inClass": false
+  }
+ ]
+}
