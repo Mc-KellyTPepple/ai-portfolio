@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import PetsQuiz from "@/components/PetsQuiz";
 import CaseStudy, { type CaseStudyData } from "@/components/CaseStudy";
 
 export const metadata: Metadata = {
@@ -76,5 +77,5 @@ const data: CaseStudyData = {
 };
 
 export default function Page() {
-  return <CaseStudy d={data} />;
+  return <CaseStudy d={data} interactive={<PetsQuiz />} />;
 }

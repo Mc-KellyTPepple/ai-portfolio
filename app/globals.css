@@ -2482,3 +2482,20 @@ ul {
 .heroActions .btn { padding: 0.75rem 1.05rem; white-space: nowrap; }
 .heroStart { margin: 1.1rem 0 0; font-size: 0.92rem; color: var(--muted); line-height: 1.7; }
 .heroStart a { color: var(--foreground); text-decoration: underline; text-underline-offset: 3px; }
+
+/* PyTorch Pets quiz */
+.pqCard { max-width: 640px; padding: 1.25rem; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); }
+.pqCount { margin: 0 0 0.6rem; color: var(--muted); font-size: 0.85rem; }
+.pqImg { display: block; width: 100%; max-height: 360px; object-fit: contain; border-radius: 12px; background: #e9edf2; }
+.pqOpts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-top: 0.9rem; }
+.pqOpt { padding: 0.75rem 0.9rem; border: 1px solid var(--border); border-radius: 0.65rem; background: transparent; color: var(--foreground); font: inherit; font-weight: 600; cursor: pointer; text-align: left; }
+.pqOpt:hover:not(:disabled) { border-color: var(--brand); }
+.pqOpt:disabled { cursor: default; }
+.pqOpt[data-state="right"] { border-color: #16a34a; background: rgba(22, 163, 74, 0.14); }
+.pqOpt[data-state="wrong"] { border-color: #dc2626; background: rgba(220, 38, 38, 0.12); }
+.pqReveal { margin-top: 0.9rem; display: grid; gap: 0.7rem; justify-items: start; }
+.pqReveal p, .pqDone p { margin: 0; }
+.pqScore { font-size: 1.6rem; font-weight: 700; margin: 0 0 0.6rem !important; }
+.pqDone { display: grid; gap: 0.8rem; justify-items: start; }
+.pqNote { margin: 1rem 0 0; color: var(--muted); font-size: 0.78rem; line-height: 1.5; }
+@media (max-width: 520px) { .pqOpts { grid-template-columns: 1fr; } }
