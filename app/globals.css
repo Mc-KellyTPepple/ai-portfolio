@@ -2526,3 +2526,4 @@ ul {
   .relTable td { display: flex; justify-content: space-between; gap: 1rem; padding: 0.2rem 0; text-align: right; }
   .relTable td::before { content: attr(data-label); color: var(--muted); text-align: left; flex: none; }
 }
+.wu .wuTable th { overflow-wrap: normal; }
