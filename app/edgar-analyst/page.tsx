@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     "A research agent that answers questions about SEC 10-K filings with calculator-checked numbers and filing citations, plus an automatic evaluation suite. Groq models, cloud hosting. Ask it a question.",
   alternates: { canonical: "/edgar-analyst" },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "EDGAR Analyst | Mc-Kelly Pepple",
     description:
       "Agent over SEC 10-K filings with cited answers, honest refusals and a measured evaluation suite.",

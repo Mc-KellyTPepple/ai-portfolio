@@ -14,6 +14,7 @@ export const metadata: Metadata = {
     "Speak for up to 30 seconds and get a transcript, a summary and a to-do list in which every task points at the words you said. Transcription accuracy is measured as word error rate on public LibriSpeech recordings.",
   alternates: { canonical: "/voice-to-tasks" },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Voice to Tasks | Mc-Kelly Pepple",
     description: "Speech to a checked to-do list, with measured word error rate.",
     type: "article",

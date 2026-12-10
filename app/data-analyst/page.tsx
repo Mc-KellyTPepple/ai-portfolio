@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     "Ask questions of a database or a CSV in plain English. A read-only SQL agent that fixes its own errors, measured on the Spider benchmark with the failures reported. Groq-hosted models, cloud hosting.",
   alternates: { canonical: "/data-analyst" },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Data Analyst Agent | Mc-Kelly Pepple",
     description: "Text-to-SQL agent with a read-only guard, measured on Spider, with an honest failure analysis.",
     type: "article",

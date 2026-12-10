@@ -8,6 +8,7 @@ export const metadata: Metadata = {
     "An evaluation toolkit for RAG and LLM apps: grades recorded answers for correctness, citations and refusals, with confidence intervals and a CI gate. Demonstrated on an SEC-filing agent.",
   alternates: { canonical: "/rag-evalkit" },
   openGraph: {
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "rag-evalkit | Mc-Kelly Pepple",
     description: "A test harness for RAG and LLM apps, with measured results on an SEC-filing agent.",
     type: "article",
