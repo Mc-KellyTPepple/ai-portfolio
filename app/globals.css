@@ -2527,3 +2527,6 @@ ul {
   .relTable td::before { content: attr(data-label); color: var(--muted); text-align: left; flex: none; }
 }
 .wu .wuTable th { overflow-wrap: normal; }
+
+.footerMirror { margin: 0.9rem auto 0; max-width: 1100px; padding: 0 1.25rem; text-align: center; color: var(--muted); font-size: 0.82rem; line-height: 1.6; }
+.footerMirror a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }

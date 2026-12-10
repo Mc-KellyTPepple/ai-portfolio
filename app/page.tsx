@@ -403,6 +403,11 @@ export default function Home() {
           <SocialLinks className="footerSocial" />
           <a href="#top">Back to top &uarr;</a>
         </div>
+        <p className="footerMirror">
+          Can&apos;t open this page? This site has two addresses:{" "}
+          <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a> and{" "}
+          <a href="https://mckelly-pepple-backup.onrender.com">mckelly-pepple-backup.onrender.com</a>.
+        </p>
       </footer>
     </>
   );
