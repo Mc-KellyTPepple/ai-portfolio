@@ -11,7 +11,13 @@ export const metadata: Metadata = {
   title: `${TITLE} | Mc-Kelly Pepple`,
   description: DESC,
   alternates: { canonical: "/trick-the-tiny-ai/write-up" },
-  openGraph: { title: TITLE, description: DESC, type: "article" },
+  openGraph: {
+    title: TITLE,
+    description: DESC,
+    type: "article",
+    url: "/trick-the-tiny-ai/write-up",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+  },
 };
 
 export default function WriteUp() {
