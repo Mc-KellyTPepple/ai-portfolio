@@ -19,6 +19,8 @@ const PAGES = [
   "voice-to-tasks",
 ];
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   return PAGES.map((p) => ({
     url: p ? `${BASE}/${p}` : BASE,
