@@ -25,6 +25,13 @@ const TOTAL_BUDGET_MS = 120_000;
 const RETRY_GAP_MS = 2_500;
 const SLOW_AFTER_SECONDS = 4;
 
+// Same list as app/api/ping/route.ts. Only used when that route does not exist (static backup host).
+const PROBE_URLS: Record<string, string> = {
+  plant: "https://plant-disease-diagnosis-alvy.onrender.com/",
+  animal: "https://my-first-ai-image-classifier.onrender.com/",
+  rag: "https://rag-api-c6b1.onrender.com/health",
+};
+
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /**
@@ -45,6 +52,11 @@ async function ping(
         signal,
       });
       const body = (await res.json().catch(() => null)) as { up?: unknown } | null;
+      // The backup copy of the site is a static host with no /api/ping. Ask the service directly instead.
+      if (res.status === 404 && body === null && PROBE_URLS[probe]) {
+        await fetch(PROBE_URLS[probe], { mode: "no-cors", cache: "no-store", signal });
+        return "reachable";
+      }
       return res.ok && body?.up === true ? "verified" : "down";
     } catch {
       return "down";
