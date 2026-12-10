@@ -406,7 +406,7 @@ export default function Home() {
         <p className="footerMirror">
           Can&apos;t open this page? This site has two addresses:{" "}
           <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a> and{" "}
-          <a href="https://mckelly-pepple-backup.onrender.com">mckelly-pepple-backup.onrender.com</a>.
+          <a href="https://mckelly-pepple.onrender.com">mckelly-pepple.onrender.com</a>.
         </p>
       </footer>
     </>
