@@ -5,6 +5,6 @@ export const dynamic = "force-static";
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: "*", allow: "/", disallow: "/api/" },
-    sitemap: "https://mckelly-pepple.vercel.app/sitemap.xml",
+    sitemap: "https://mc-kellytpepple.github.io/sitemap.xml",
   };
 }

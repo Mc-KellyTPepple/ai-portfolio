@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 
-const BASE = "https://mckelly-pepple.vercel.app";
+const BASE = "https://mc-kellytpepple.github.io";
 const PAGES = [
   "",
   "animal-classifier",

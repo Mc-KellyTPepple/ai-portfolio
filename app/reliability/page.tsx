@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title: "Reliability scorecard | Mc-Kelly Pepple",
   description:
     "Automated test and evaluation results for my projects, taken from GitHub Actions run history, failures included.",
-  alternates: { canonical: "https://mckelly-pepple.vercel.app/reliability" },
+  alternates: { canonical: "https://mc-kellytpepple.github.io/reliability" },
 };
 
 export default function ReliabilityPage() {

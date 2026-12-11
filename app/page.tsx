@@ -31,7 +31,7 @@ const personSchema = {
     "React",
     "Node.js",
   ],
-  url: "https://mckelly-pepple.vercel.app",
+  url: "https://mc-kellytpepple.github.io",
   sameAs: [SOCIAL.github, SOCIAL.linkedin, "https://scholar.google.com/citations?user=Cuec4loAAAAJ", "https://www.researchgate.net/profile/Mc-Kelly-Pepple", "https://orcid.org/0009-0003-6576-9718"],
 };
 
@@ -404,10 +404,9 @@ export default function Home() {
           <a href="#top">Back to top &uarr;</a>
         </div>
         <p className="footerMirror">
-          Can&apos;t open this page? This site has three addresses:{" "}
-          <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a>,{" "}
+          Can&apos;t open this page? This site has two addresses:{" "}
           <a href="https://mc-kellytpepple.github.io">mc-kellytpepple.github.io</a> and{" "}
-          <a href="https://mckelly-pepple.onrender.com">mckelly-pepple.onrender.com</a>.
+          <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a>.
         </p>
       </footer>
     </>
