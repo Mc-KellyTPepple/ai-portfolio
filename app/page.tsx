@@ -404,8 +404,9 @@ export default function Home() {
           <a href="#top">Back to top &uarr;</a>
         </div>
         <p className="footerMirror">
-          Can&apos;t open this page? This site has two addresses:{" "}
-          <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a> and{" "}
+          Can&apos;t open this page? This site has three addresses:{" "}
+          <a href="https://mckelly-pepple.vercel.app">mckelly-pepple.vercel.app</a>,{" "}
+          <a href="https://mc-kellytpepple.github.io">mc-kellytpepple.github.io</a> and{" "}
           <a href="https://mckelly-pepple.onrender.com">mckelly-pepple.onrender.com</a>.
         </p>
       </footer>
