@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     "Fine-tuning MobileNetV3-Small in PyTorch on Oxford-IIIT Pets, exporting to ONNX and INT8, with honest baselines, three seeds and confidence intervals.",
   alternates: { canonical: "/pytorch-pets" },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "PyTorch Pets Fine-tuning | Mc-Kelly Pepple",
     description: "Fine-tuning, ONNX export and INT8 quantization, measured against honest baselines.",
     type: "article",

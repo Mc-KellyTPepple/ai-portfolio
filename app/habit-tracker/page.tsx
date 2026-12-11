@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     "An installable habit tracker for phone and desktop that sends three push reminders a day and stops the moment one is delivered. Static frontend, Supabase Postgres, pg_cron and Edge Functions. Try the live app.",
   alternates: { canonical: "/habit-tracker" },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Habit Tracker | Mc-Kelly Pepple",
     description:
       "Installable habit tracker with three daily push reminders that stop on delivery. Static frontend, Supabase pg_cron and Edge Functions.",

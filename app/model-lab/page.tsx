@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     "Upload a spreadsheet and get a trained model plus an honest account of how far to trust it: leak detection, a fair comparison against a baseline, a held-out test score with an interval, a prediction form and drift monitoring. Its own claims are checked on public datasets.",
   alternates: { canonical: "/model-lab" },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Model Lab | Mc-Kelly Pepple",
     description: "Train a model on your spreadsheet and see how far to trust it. The tool is itself benchmarked.",
     type: "article",

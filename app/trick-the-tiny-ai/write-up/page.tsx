@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: DESC,
     type: "article",
     url: "/trick-the-tiny-ai/write-up",
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
   },
 };
 

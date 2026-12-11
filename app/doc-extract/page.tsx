@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "A vision model reads receipts and invoices into structured data, an arithmetic validator flags what does not add up, and it is measured on the public CORD set against OCR baselines. Groq-hosted models, cloud hosting.",
   alternates: { canonical: "/doc-extract" },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Doc Extract | Mc-Kelly Pepple",
     description: "Receipt and invoice extraction with a vision model and arithmetic validation, measured against OCR baselines.",
     type: "article",

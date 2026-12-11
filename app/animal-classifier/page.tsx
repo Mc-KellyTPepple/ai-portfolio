@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   description: demo.metaDescription,
   alternates: { canonical: demo.path },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: demo.metaTitle,
     description: demo.metaDescription,
     type: "article",

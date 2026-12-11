@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     "Predict what a tiny 0.6-billion-parameter AI will do with a request: call a tool, ask a question, or answer without one. A replay of recorded outputs from a pre-registered test of 160 held-out cases.",
   alternates: { canonical: "/trick-the-tiny-ai" },
   openGraph: {
-    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
     title: "Trick the Tiny AI | Mc-Kelly Pepple",
     description:
       "Can a very small AI tell when not to use a tool? Predict its behaviour, then see what it really did, from a pre-registered test.",

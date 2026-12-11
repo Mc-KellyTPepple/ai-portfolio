@@ -45,9 +45,11 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "Mc-Kelly Pepple",
     url: "/",
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/og-share.png"],
     title: "Mc-Kelly Pepple | Applied AI / AI Systems Engineer",
     description:
       "Applied AI / AI Systems Engineer: LLMs, AI agents & multimodal AI, RAG, computer vision and full-stack AI with Python, PyTorch and React.",
