@@ -8,6 +8,15 @@ export const metadata: Metadata = {
   description:
     "Automated test and evaluation results for my projects, taken from GitHub Actions run history, failures included.",
   alternates: { canonical: "https://mc-kellytpepple.github.io/reliability" },
+  openGraph: {
+    title: "Reliability scorecard | Mc-Kelly Pepple",
+    description:
+      "Automated test and evaluation results for my projects, taken from GitHub Actions run history, failures included.",
+    type: "website",
+    siteName: "Mc-Kelly Pepple",
+    url: "/reliability",
+    images: [{ url: "/og-share.png", width: 1200, height: 630, alt: "Mc-Kelly Pepple, Applied AI / AI Systems Engineer" }],
+  },
 };
 
 export default function ReliabilityPage() {
