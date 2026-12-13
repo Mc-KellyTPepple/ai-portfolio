@@ -55,7 +55,7 @@ export const metadata: Metadata = {
       "Applied AI / AI Systems Engineer: LLMs, AI agents & multimodal AI, RAG, computer vision and full-stack AI with Python, PyTorch and React.",
   },
   verification: {
-    google: "fR1I8jNBDh7PwOcMsCwIoKaZrSWpOYy8yc1ZCCEg3ag",
+    google: ["fR1I8jNBDh7PwOcMsCwIoKaZrSWpOYy8yc1ZCCEg3ag", "-rVeu4OgeZlyLUN8sP9NBg8qTY1dN6B-M6mRssXAcqI"],
   },
 };
 
