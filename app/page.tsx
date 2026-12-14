@@ -48,7 +48,7 @@ const background: { title: string; items: BackgroundItem[] }[] = [
       },
       {
         head: "Full Stack Developer, ATOD-Tech",
-        text: "Developed and deployed Nexora AI, an AI business manager that learns a business's products and customers, answers customers for it and flags what needs the owner's attention each day. Also full-stack web applications: software engineering, system integration and deployment.",
+        text: "Developed and deployed Nexora AI, an AI business manager: Next.js and Supabase, an LLM agent, RAG over the business's own files, customer messaging on WhatsApp, Instagram and Facebook, and Paystack billing. Also full-stack web applications: software engineering, system integration and deployment.",
         url: "https://nexorabusinessai.com/home",
         linkLabel: "Visit Nexora AI",
       },

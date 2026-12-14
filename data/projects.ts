@@ -266,10 +266,10 @@ export const projects: Project[] = [
     slug: "nexora-ai",
     image: "/thumbs/nexora-ai.webp",
     title: "Nexora AI",
-    tagline: "An AI business manager I developed and deployed for ATOD-Tech",
+    tagline: "A full-stack AI business manager I developed and deployed for ATOD-Tech",
     description:
-      "A commercial product for businesses that sell products and serve customers. It learns the business's products, prices and policies and answers from them with sources, replies to customers on WhatsApp, Instagram and Facebook from one inbox, and flags what needs the owner's attention each day. It also includes a community for business owners and market trends refreshed every hour. Sign-in is required, so there is no public demo here.",
-    tags: ["AI Assistant", "Customer Messaging", "Business Knowledge", "Commercial Product"],
+      "A commercial product for businesses that sell products and serve customers: a Next.js web app on a Supabase backend with 38 serverless functions. It answers from the business's own files with sources (RAG), runs a tool-using AI agent, receives and replies to customer messages on WhatsApp, Instagram and Facebook, and handles Paystack subscriptions, a CRM, orders, inventory, scheduled jobs and team roles. Sign-in is required, so there is no public demo here.",
+    tags: ["LLM Agents", "RAG", "Next.js + Supabase", "Commercial Product"],
     year: "2026",
     featured: true,
     url: "https://nexorabusinessai.com/home",
