@@ -262,4 +262,19 @@ export const projects: Project[] = [
     accent: "amber",
     repo: "https://github.com/Mc-KellyTPepple/my-first-ai-image-classifier",
   },
+  {
+    slug: "nexora-ai",
+    image: "/thumbs/nexora-ai.webp",
+    title: "Nexora AI",
+    tagline: "An AI business manager I developed and deployed for ATOD-Tech",
+    description:
+      "A commercial product for businesses that sell products and serve customers. It learns the business's products, prices and policies and answers from them with sources, replies to customers on WhatsApp, Instagram and Facebook from one inbox, and flags what needs the owner's attention each day. It also includes a community for business owners and market trends refreshed every hour. Sign-in is required, so there is no public demo here.",
+    tags: ["AI Assistant", "Customer Messaging", "Business Knowledge", "Commercial Product"],
+    year: "2026",
+    featured: true,
+    url: "https://nexorabusinessai.com/home",
+    category: "Commercial product · ATOD-Tech",
+    cta: "Visit Nexora AI",
+    accent: "cyan",
+  },
 ];

@@ -35,7 +35,7 @@ const personSchema = {
   sameAs: [SOCIAL.github, SOCIAL.linkedin, "https://scholar.google.com/citations?user=Cuec4loAAAAJ", "https://www.researchgate.net/profile/Mc-Kelly-Pepple", "https://orcid.org/0009-0003-6576-9718"],
 };
 
-type BackgroundItem = { head: string; meta?: string; text?: string; url?: string };
+type BackgroundItem = { head: string; meta?: string; text?: string; url?: string; linkLabel?: string };
 
 const background: { title: string; items: BackgroundItem[] }[] = [
   {
@@ -48,7 +48,9 @@ const background: { title: string; items: BackgroundItem[] }[] = [
       },
       {
         head: "Full Stack Developer, ATOD-Tech",
-        text: "Full-stack web applications: software engineering, system integration and deployment.",
+        text: "Developed and deployed Nexora AI, an AI business manager that learns a business's products and customers, answers customers for it and flags what needs the owner's attention each day. Also full-stack web applications: software engineering, system integration and deployment.",
+        url: "https://nexorabusinessai.com/home",
+        linkLabel: "Visit Nexora AI",
       },
       {
         head: "Technology & Python Tutor, KiddiEdu",
@@ -296,7 +298,7 @@ export default function Home() {
                       {item.text && <span className="bgText">{item.text}</span>}
                       {item.url && (
                         <a className="bgLink" href={item.url} target="_blank" rel="noopener noreferrer">
-                          Verify credential &#8599;
+                          {item.linkLabel ?? "Verify credential"} &#8599;
                         </a>
                       )}
                     </li>
