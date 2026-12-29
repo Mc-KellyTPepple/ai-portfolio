@@ -5,6 +5,7 @@ const links = [
   { href: "#toolkit", label: "Toolkit" },
   { href: "#background", label: "Background" },
   { href: "#about", label: "About" },
+  { href: "/ask-my-work", label: "Ask AI" },
 ];
 
 export default function Nav() {

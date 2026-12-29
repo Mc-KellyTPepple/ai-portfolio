@@ -198,6 +198,8 @@ export default function Home() {
               <Link href="/edgar-analyst">Ask a 10-K question</Link>
               {" · "}
               <Link href="/reliability">See the reliability scorecard</Link>
+              {" · "}
+              <Link href="/ask-my-work">Ask about my work</Link>
             </p>
 
             <SocialLinks variant="labeled" className="heroSocial" />
