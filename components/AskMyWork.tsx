@@ -1,6 +1,6 @@
 "use client";
 
-import { createElement } from "react";
+import { createElement, useEffect, useState } from "react";
 import Script from "next/script";
 
 // The chat element comes from TensorPass AI Connect (open source, Apache-2.0). Its script is pinned to one exact
@@ -11,8 +11,10 @@ const ELEMENTS_SRC = "https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-element
 // Always the Vercel address, because the GitHub Pages copy of the site is static and has no server.
 const MCP_URL = "https://mckelly-pepple.vercel.app/api/mcp";
 
-// A TensorPass site key is public by design (it sits in the page). Left empty until one is created for this domain.
-const SITE_KEY = process.env.NEXT_PUBLIC_TENSORPASS_SITE_KEY ?? "";
+// A TensorPass site key is public by design (it sits in the page's code and grants no access by itself).
+// It was created for the main address and only works from that domain, so it is used only there.
+const SITE_KEY = "tpk_6321XzV3Kx6Z1Orbh6Gx7eXR";
+const SITE_KEY_HOST = "mc-kellytpepple.github.io";
 
 const SYSTEM =
   "You answer questions about Mc-Kelly Pepple's public portfolio, for people deciding whether to work with him. " +
@@ -21,9 +23,17 @@ const SYSTEM =
   "the project page when you mention a project.";
 
 export default function AskMyWork() {
+  // The script reads its settings when it loads, so it is added only after the page knows which address it is on.
+  const [siteKey, setSiteKey] = useState<string | null>(null);
+  useEffect(() => {
+    setSiteKey(window.location.hostname === SITE_KEY_HOST ? SITE_KEY : "");
+  }, []);
+
   return (
     <>
-      <Script src={ELEMENTS_SRC} strategy="afterInteractive" {...(SITE_KEY ? { "data-site-key": SITE_KEY } : {})} />
+      {siteKey !== null && (
+        <Script src={ELEMENTS_SRC} strategy="afterInteractive" {...(siteKey ? { "data-site-key": siteKey } : {})} />
+      )}
       {createElement("aiconnect-chat", { variant: "inline", mcp: MCP_URL, system: SYSTEM })}
     </>
   );
