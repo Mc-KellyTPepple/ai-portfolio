@@ -54,8 +54,9 @@ export default function AskMyWorkPage() {
             <ul className="eaLimits">
               <li>
                 It uses <a href="https://github.com/tensorpass/aiconnect" target="_blank" rel="noopener noreferrer">TensorPass AI Connect</a>,
-                an open-source SDK. The answer is written by <em>your</em> AI account (for example ChatGPT, Claude or
-                Gemini, connected through AI Wallet), so this site holds no model key and pays nothing per answer.
+                an open-source SDK. If you connect your own AI account (for example ChatGPT, Claude or Gemini, through
+                AI Wallet), the answer is written by <em>that</em> account. This site holds no model key and pays
+                nothing per answer either way.
               </li>
               <li>
                 The MCP server is read-only and returns only text that is already on this site: the project
@@ -67,8 +68,9 @@ export default function AskMyWorkPage() {
                 check the page before relying on an answer.
               </li>
               <li>
-                Without an AI account connected, you may only be offered sign-in options. That is how AI Connect
-                works, and it is the cost of not running a paid model for every visitor.
+                Without an AI account connected you get a small number of free answers, with a counter under the
+                chat. TensorPass sets that allowance (3 per 24 hours when I checked), and it can change. After
+                that you can connect an AI account or sign in.
               </li>
             </ul>
           </div>
