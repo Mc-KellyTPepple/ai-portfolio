@@ -15,6 +15,7 @@ const PAGES = [
   "habit-tracker",
   "model-lab",
   "reliability",
+  "ask-my-work",
   "plant-disease",
   "voice-to-tasks",
 ];

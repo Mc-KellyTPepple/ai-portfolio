@@ -252,6 +252,10 @@ export default function Home() {
             <Link href="/reliability">See the reliability scorecard</Link>: test and evaluation
             history for these projects, failures included.
           </p>
+          <p>
+            <Link href="/ask-my-work">Ask about my work</Link>: a small AI mode for this site, built with the
+            open-source TensorPass AI Connect SDK. It answers on your own AI account.
+          </p>
         </section>
 
         <section id="toolkit" className="section">
